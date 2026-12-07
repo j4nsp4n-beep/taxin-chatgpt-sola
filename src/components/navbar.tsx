@@ -29,14 +29,14 @@ export function Navbar() {
           : "bg-transparent"
       }`}
     >
-      <div className="mx-auto flex h-[72px] w-full max-w-7xl items-center justify-between px-6">
-        <Link href="/" className="inline-flex items-center" aria-label="AI Sistemi">
+      <div className="mx-auto flex h-16 w-full max-w-7xl items-center justify-between gap-2 px-3 sm:h-[72px] sm:gap-4 sm:px-6">
+        <Link href="/" className="inline-flex shrink-0 items-center" aria-label="AI Sistemi">
           <img
             src="/brand/aisistemi-wordmark.png"
             alt="AI Sistemi"
             width={1265}
             height={281}
-            className="h-12 w-auto"
+            className="h-auto w-[clamp(7.25rem,34vw,8.5rem)] sm:h-12 sm:w-auto"
           />
         </Link>
 
@@ -54,7 +54,7 @@ export function Navbar() {
 
         <Link
           href="/rezervacija"
-          className="rounded-full bg-[#ff5722] px-4 py-2 text-sm font-semibold text-white transition hover:bg-[#ff4500]"
+          className="w-[9.5rem] shrink-0 rounded-full bg-[#ff5722] px-3 py-2 text-center text-xs font-semibold leading-tight text-white transition hover:bg-[#ff4500] sm:w-auto sm:px-4 sm:text-sm sm:leading-normal"
         >
           Brezplačen Pregled Procesa
         </Link>
