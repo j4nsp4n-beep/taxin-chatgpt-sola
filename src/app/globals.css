@@ -350,6 +350,16 @@ body {
   }
 }
 
+/* Progressive fallback for browsers such as iOS Safari 18 and earlier.
+   JavaScript adds the attribute only when view timelines are unsupported. */
+.scroll-lit[data-scroll-lit-fallback] > span {
+  color: transparent;
+  background: linear-gradient(#ffffff 0 0) 0 0 / var(--scroll-lit-progress, 0%) 100% no-repeat #94a3b8;
+  background-clip: text;
+  -webkit-background-clip: text;
+  animation: none;
+}
+
 @keyframes scroll-lit {
   to {
     background-size: 100% 100%;

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Navbar } from "@/components/navbar";
+import { ScrollLitPayoff } from "@/components/scroll-lit-payoff";
 
 export const metadata: Metadata = {
   title: "AI sistem za direktorja, ki pozna projekte, stranke in sestanke",
@@ -156,9 +157,7 @@ export default function DirectorPage() {
           aria-label="Ključni učinek sistema"
         >
           <div className="mx-auto max-w-4xl px-6">
-            <p className="scroll-lit text-center text-3xl font-extrabold leading-tight md:text-5xl">
-              <span>Ekipa vpraša sistem, ne vas.</span>
-            </p>
+            <ScrollLitPayoff />
           </div>
         </section>
 
