@@ -150,6 +150,18 @@ export default function DirectorPage() {
           </div>
         </section>
 
+        {/* Scroll-driven payoff */}
+        <section
+          className="border-t border-slate-100 bg-slate-900 py-24 md:py-32"
+          aria-label="Ključni učinek sistema"
+        >
+          <div className="mx-auto max-w-4xl px-6">
+            <p className="scroll-lit text-center text-3xl font-extrabold leading-tight md:text-5xl">
+              <span>Ekipa vpraša sistem, ne vas.</span>
+            </p>
+          </div>
+        </section>
+
         {/* Connectors */}
         <section className="border-t border-slate-100 bg-slate-50 py-20 md:py-28">
           <div className="mx-auto max-w-5xl px-6">

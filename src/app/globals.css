@@ -327,3 +327,47 @@ body {
 .blog-prose details[open] > *:not(summary) {
   animation: faqSlideDown 0.25s ease-out;
 }
+
+/* Scroll-driven payoff on the director landing page.
+   Unsupported, reduced-motion and forced-colors modes stay fully readable. */
+.scroll-lit > span {
+  color: #ffffff;
+}
+
+@supports (animation-timeline: view()) {
+  .scroll-lit {
+    view-timeline: --scroll-lit block;
+  }
+
+  .scroll-lit > span {
+    color: transparent;
+    background: linear-gradient(#ffffff 0 0) 0 0 / 0% 100% no-repeat #94a3b8;
+    background-clip: text;
+    -webkit-background-clip: text;
+    animation: scroll-lit linear both;
+    animation-timeline: --scroll-lit;
+    animation-range: cover 20% cover 60%;
+  }
+}
+
+@keyframes scroll-lit {
+  to {
+    background-size: 100% 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-lit > span {
+    color: #ffffff;
+    background: none;
+    animation: none;
+  }
+}
+
+@media (forced-colors: active) {
+  .scroll-lit > span {
+    color: CanvasText;
+    background: none;
+    animation: none;
+  }
+}
