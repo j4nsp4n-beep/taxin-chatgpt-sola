@@ -208,7 +208,7 @@ function Navbar() {
           <img src="/brand/aisistemi-wordmark.png" alt="AI Sistemi" width={1265} height={281} className="h-9 w-auto sm:h-12" />
         </Link>
         <nav className="hidden gap-8 md:flex">
-          {[["Kako poteka", "#kako-poteka"], ["Razvojna pot", "#razvojna-pot"], ["Za koga", "#za-koga"], ["FAQ", "#faq"]].map(([l, href]) => (
+          {[["Pristop", "#kako-poteka"], ["Za koga", "#za-koga"], ["Blog", "/blog"], ["Ocena procesa", "/ocena-procesa"]].map(([l, href]) => (
             <Link key={l} href={href} className="text-sm text-slate-500 hover:text-slate-900 transition">
               {l}
             </Link>
@@ -493,7 +493,7 @@ export default function PregledPripravljenosti() {
                   Celotna ekipa uporablja sistem vsak na svojem delovnem mestu. Prodaja vidi stranke, ponudbe in povpraševanja. Operativa vidi projekte, roke in postopke. Vodstvo vidi celotno sliko. Sistem se poveže na vsa obstoječa orodja in omogoča avtomatizacijo delovnih tokov.
                 </p>
                 <p className="mt-6 text-xs text-slate-400">Za podjetja ki želijo centralen AI sistem za celotno ekipo.</p>
-                <Link href="/pregled-pripravljenosti" className="mt-4 text-sm font-semibold text-[#ff5722] hover:text-[#ff4500]">
+                <Link href="/pregled-procesa" className="mt-4 text-sm font-semibold text-[#ff5722] hover:text-[#ff4500]">
                   Poglejte sistem za podjetje →
                 </Link>
               </div>
@@ -867,7 +867,7 @@ export default function PregledPripravljenosti() {
                 dovolj jasni, da ima uvedba AI smisel.
               </p>
               <a
-                href="/preveri" target="_blank" rel="noopener noreferrer"
+                href="/ocena-procesa" target="_blank" rel="noopener noreferrer"
                 className="mt-8 inline-block rounded-full bg-[#ff5722] px-8 py-3.5 text-sm font-semibold text-white transition hover:bg-[#ff4500]"
               >
                 Preverite pripravljenost →
@@ -1001,7 +1001,7 @@ export default function PregledPripravljenosti() {
                 Rezervirajte 30 min pregled
               </a>
               <a
-                href="/preveri" target="_blank" rel="noopener noreferrer"
+                href="/ocena-procesa" target="_blank" rel="noopener noreferrer"
                 className="rounded-full border border-white/20 px-8 py-3.5 text-sm font-semibold text-white/60 hover:border-white/40 hover:text-white transition"
               >
                 Preverite pripravljenost →
@@ -1022,6 +1022,15 @@ export default function PregledPripravljenosti() {
           </Link>
           <Link href="/ai-kot-generator-prihrankov" className="transition hover:text-white/70">
             Primer generatorja prihrankov
+          </Link>
+          <Link href="/blog" className="transition hover:text-white/70">
+            Blog
+          </Link>
+          <Link href="/ocena-procesa" className="transition hover:text-white/70">
+            Ocena procesa
+          </Link>
+          <Link href="/pregled-procesa" className="transition hover:text-white/70">
+            Pregled procesa
           </Link>
         </nav>
         <p className="text-white/20">© {new Date().getFullYear()} AI Sistemi</p>

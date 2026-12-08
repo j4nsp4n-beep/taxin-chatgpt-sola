@@ -33,6 +33,7 @@ export async function generateMetadata({
       url,
       type: "article",
       publishedTime: post.date || undefined,
+      modifiedTime: post.dateModified || post.date || undefined,
       authors: [post.author],
       images,
     },
@@ -75,7 +76,7 @@ export default async function BlogPostPage({
     headline: post.title,
     description: post.description,
     datePublished: post.date,
-    dateModified: post.date,
+    dateModified: post.dateModified || post.date,
     inLanguage: "sl-SI",
     image: post.heroImage ? [`${SITE_URL}${post.heroImage}`] : undefined,
     author: { "@id": `${SITE_URL}/#jan-span` },
@@ -111,6 +112,12 @@ export default async function BlogPostPage({
           })),
         }
       : null;
+
+  const ctaHref = post.ctaTarget?.startsWith("https://aisistemi.si/")
+    ? post.ctaTarget.replace("https://aisistemi.si", "")
+    : post.ctaTarget?.startsWith("/")
+      ? post.ctaTarget
+      : "/ocena-procesa";
 
   return (
     <>
@@ -208,16 +215,16 @@ export default async function BlogPostPage({
             </p>
             <div className="mt-8 flex flex-wrap justify-center gap-3">
               <Link
-                href="/rezervacija"
+                href={ctaHref}
                 className="rounded-full bg-[#ff5722] px-6 py-3 text-sm font-semibold text-white transition hover:bg-[#ff4500]"
               >
-                Brezplačen pregled procesa
+                Nadaljujte z naslednjim korakom
               </Link>
               <Link
-                href="/pregled-pripravljenosti"
+                href={ctaHref === "/pregled-procesa" ? "/ocena-procesa" : "/pregled-procesa"}
                 className="rounded-full border border-slate-300 px-6 py-3 text-sm font-semibold text-slate-700 transition hover:border-slate-900 hover:text-slate-900"
               >
-                Načrt uvedbe AI
+                {ctaHref === "/pregled-procesa" ? "Predhodna ocena procesa" : "Človeški pregled procesa"}
               </Link>
             </div>
           </div>

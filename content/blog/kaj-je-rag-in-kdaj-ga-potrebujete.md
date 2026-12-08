@@ -10,11 +10,12 @@ secondary_kwds:
   - retrieval augmented generation slovensko
   - rag chatbot
   - RAG AI
-cta_target: https://aisistemi.si/pregled-pripravljenosti
+cta_target: https://aisistemi.si/pregled-procesa
 tip: GEO
 author: Jan Špan
 publisher: AI Sistemi
 date: 2026-05-31
+date_modified: 2026-12-08
 status: published
 title_tag: "Kaj je RAG in kdaj ga potrebujete"
 meta_description: "Kaj je RAG v poslovnem jeziku: kdaj rag sistem pomaga, kdaj zataji in kaj morate urediti pred RAG AI projektom."
@@ -50,7 +51,7 @@ Zveni preprosto.
 
 Težava je, da "najde dokument" še ne pomeni "razume situacijo".
 
-> **Je vaš problem res iskanje po virih?** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-pripravljenosti) Skupaj preverimo, ali potrebujete RAG, kontekstno plast ali samo bolj urejen proces.
+> **Je vaš problem res iskanje po virih?** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-procesa) Skupaj preverimo, ali potrebujete RAG, kontekstno plast ali samo bolj urejen proces.
 
 ## Zakaj RAG sploh obstaja?
 
@@ -128,7 +129,7 @@ Hitro opozorilo: RAG lahko naredi napačen odgovor bolj prepričljiv.
 
 Ko AI navede vir, mu ljudje bolj zaupajo. Če je vir napačen, zastarel ali iztrgan iz konteksta, zaupanje postane tveganje. Zato mora imeti dober rag sistem tudi pravila za zavrnitev odgovora, ne samo boljše iskanje.
 
-> **Če so dokumenti neurejeni, RAG samo pospeši iskanje po neredu.** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-pripravljenosti) Pregled pokaže, ali morate najprej urediti vire, pravila ali odgovornost.
+> **Če so dokumenti neurejeni, RAG samo pospeši iskanje po neredu.** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-procesa) Pregled pokaže, ali morate najprej urediti vire, pravila ali odgovornost.
 
 ## Kaj morate urediti pred RAG sistemom?
 
@@ -142,9 +143,9 @@ Pred RAG sistemom uredite štiri stvari.
 
 **Četrtič: pregled odgovora.** Pri nizkotveganih vprašanjih lahko sistem odgovori sam. Pri ponudbah, pogodbah, kadrovskih temah in finančnih odločitvah mora človek vedeti, kaj preverja: vir, datum, številko, izjemo in posledico.
 
-Tu se poveže RAG in širši [AI sistem za podjetje](https://aisistemi.si/pregled-pripravljenosti). RAG je lahko ena plast. Ni pa celoten sistem. Podjetje potrebuje še [podatke, kontekst, orodja in proces](https://aisistemi.si/blog/kako-uvesti-ai-v-podjetje-4-plasti), drugače AI ostane pameten vmesnik nad starim neredom.
+Tu se poveže RAG in širši [AI sistem za podjetje](https://aisistemi.si/pregled-procesa). RAG je lahko ena plast. Ni pa celoten sistem. Podjetje potrebuje še [podatke, kontekst, orodja in proces](https://aisistemi.si/blog/kako-uvesti-ai-v-podjetje-4-plasti), drugače AI ostane pameten vmesnik nad starim neredom.
 
-Če niste prepričani, kje ste, je koristen tudi kratek diagnostični korak, kot je [preverjanje pripravljenosti na AI](https://aisistemi.si/preveri). Ni vsak proces zrel za RAG. Nekateri potrebujejo samo boljšo mapo, jasnejši SOP ali ureditev CRM polj.
+Če niste prepričani, kje ste, je koristen tudi kratek diagnostični korak, kot je [preverjanje pripravljenosti na AI](https://aisistemi.si/ocena-procesa). Ni vsak proces zrel za RAG. Nekateri potrebujejo samo boljšo mapo, jasnejši SOP ali ureditev CRM polj.
 
 To je cenejše od napačnega projekta.
 
@@ -212,7 +213,7 @@ Ne popolnoma. RAG AI lahko zmanjša del tveganja, ker modelu pred odgovorom doda
 <details>
 <summary>Kaj pomeni kontekstna plast pri RAG sistemu?</summary>
 
-Kontekstna plast je del AI sistema, ki poskrbi, da model ne dobi samo vprašanja, ampak tudi pravo poslovno ozadje. Pri RAG to običajno pomeni izbrane odlomke iz dokumentov, lahko pa vključuje še podatke o verziji, datumu veljavnosti, pravicah dostopa, tipu stranke, zadnjem dogovoru ali tveganju odgovora. Brez te plasti model vidi premalo. Z njo lahko odgovori bolj uporabno, ker razume, na katere vire se sme opreti. Pomembno pa je, da kontekstna plast ni samo iskalna baza. V resnem poslovnem sistemu povezuje iskanje po virih, pravila odločanja in omejitve, kdaj mora AI vprašanje zavrniti ali predati človeku. Zato je RAG pogosto ena plast širšega [AI sistema za podjetje](https://aisistemi.si/pregled-pripravljenosti), ne celoten sistem. Če želite zanesljive odgovore, morate urediti, kateri kontekst je dovoljen, aktualen in dovolj dober za uporabo.
+Kontekstna plast je del AI sistema, ki poskrbi, da model ne dobi samo vprašanja, ampak tudi pravo poslovno ozadje. Pri RAG to običajno pomeni izbrane odlomke iz dokumentov, lahko pa vključuje še podatke o verziji, datumu veljavnosti, pravicah dostopa, tipu stranke, zadnjem dogovoru ali tveganju odgovora. Brez te plasti model vidi premalo. Z njo lahko odgovori bolj uporabno, ker razume, na katere vire se sme opreti. Pomembno pa je, da kontekstna plast ni samo iskalna baza. V resnem poslovnem sistemu povezuje iskanje po virih, pravila odločanja in omejitve, kdaj mora AI vprašanje zavrniti ali predati človeku. Zato je RAG pogosto ena plast širšega [AI sistema za podjetje](https://aisistemi.si/pregled-procesa), ne celoten sistem. Če želite zanesljive odgovore, morate urediti, kateri kontekst je dovoljen, aktualen in dovolj dober za uporabo.
 
 </details>
 
@@ -226,8 +227,8 @@ V RAG je smiselno vključiti dokumente, ki jih ljudje že uporabljajo kot vir re
 <details>
 <summary>Kdaj RAG ni dovolj in potrebujete procesni AI sistem?</summary>
 
-RAG ni dovolj, kadar mora AI poleg iskanja izvesti korake v procesu. Če uporabnik vpraša, kje piše rok za reklamacije, je iskanje po virih pogosto prava naloga. Če pa vpraša, kaj storiti pri konkretni stranki, mora sistem razumeti pogodbo, zadnji dogovor, status v CRM-ju, pravila izjem, tveganje in odgovornost za odločitev. To preseže klasičen rag sistem. Takrat potrebujete procesni AI sistem, ki zna uporabiti dokumente, preveriti podatke, slediti pravilom, predlagati naslednji korak in rezultat varno zapisati nazaj v delo. RAG ostane koristen kot plast za dokumente, vendar sam ne pokrije celotnega delovnega toka. Če odgovor vpliva na denar, pogodbo, obljubo stranki ali skladnost, je potreben pregled človeka. Zato je smiselno najprej preveriti pripravljenost procesa, na primer z diagnostiko, kot je [preverjanje pripravljenosti na AI](https://aisistemi.si/preveri).
+RAG ni dovolj, kadar mora AI poleg iskanja izvesti korake v procesu. Če uporabnik vpraša, kje piše rok za reklamacije, je iskanje po virih pogosto prava naloga. Če pa vpraša, kaj storiti pri konkretni stranki, mora sistem razumeti pogodbo, zadnji dogovor, status v CRM-ju, pravila izjem, tveganje in odgovornost za odločitev. To preseže klasičen rag sistem. Takrat potrebujete procesni AI sistem, ki zna uporabiti dokumente, preveriti podatke, slediti pravilom, predlagati naslednji korak in rezultat varno zapisati nazaj v delo. RAG ostane koristen kot plast za dokumente, vendar sam ne pokrije celotnega delovnega toka. Če odgovor vpliva na denar, pogodbo, obljubo stranki ali skladnost, je potreben pregled človeka. Zato je smiselno najprej preveriti pripravljenost procesa, na primer z diagnostiko, kot je [preverjanje pripravljenosti na AI](https://aisistemi.si/ocena-procesa).
 
 </details>
 
-> **Preden naročite RAG, preverite, ali imate problem, ki ga RAG sploh rešuje.** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-pripravljenosti) V 30 minutah pogledamo en proces, vire, tveganja in najvarnejši prvi korak.
+> **Preden naročite RAG, preverite, ali imate problem, ki ga RAG sploh rešuje.** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-procesa) V 30 minutah pogledamo en proces, vire, tveganja in najvarnejši prvi korak.

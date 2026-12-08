@@ -10,12 +10,13 @@ secondary_kwds:
   - digitalna preobrazba
   - digitalizacija poslovanja
   - digitalizacija procesov
-cta_target: https://aisistemi.si/pregled-pripravljenosti
+cta_target: https://aisistemi.si/pregled-procesa
 topic: T05
 tip: SEO+GEO
 author: Jan Špan
 publisher: AI Sistemi
 date: 2026-05-31
+date_modified: 2026-12-08
 status: published
 title_tag: "Digitalizacija podjetja: proces pred orodjem"
 meta_description: "Digitalizacija podjetja brez jasnih procesov pospeši zmedo. Preverite, zakaj mora proces priti pred AI, CRM ali novo programsko orodje."
@@ -81,7 +82,7 @@ Ta številka ne zavrne potrebe po digitalizaciji. Bolj verjetno kaže, da je vel
 
 Če proces ni jasen, ima prav.
 
-> **Če AI danes samo pospeši ročno preverjanje, je težava verjetno v procesu.** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-pripravljenosti) Skupaj pogledamo en konkreten proces in ugotovimo, ali je sploh pripravljen za AI.
+> **Če AI danes samo pospeši ročno preverjanje, je težava verjetno v procesu.** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-procesa) Skupaj pogledamo en konkreten proces in ugotovimo, ali je sploh pripravljen za AI.
 
 ## Kateri štirje znaki pokažejo, da proces še ni pripravljen?
 
@@ -153,9 +154,9 @@ Vodje pa morajo odgovoriti na drugo vprašanje: ali tehnologija že spreminja na
 
 BCG v poročilu [AI at Work 2025](https://www.bcg.com/publications/2025/ai-at-work-momentum-builds-but-gaps-remain) zapiše podobno poanto: samo dodajanje AI orodij obstoječim načinom dela ni dovolj, vrednost pride, ko podjetja preoblikujejo poteke dela od začetka do konca. V drugem poročilu o agentih BCG izpostavi še poslovni kontekst, podatke, odločitvena pravila in omejitve kot osnovo za uporabne AI agente.
 
-To je tudi razlog, da [AI Sistemi](https://aisistemi.si/) začnejo pri delu, ne pri modelu. Šele nato ima smisel graditi [AI sistem za podjetje](https://aisistemi.si/pregled-pripravljenosti), ki pozna kontekst, podatke in meje procesa.
+To je tudi razlog, da [AI Sistemi](https://aisistemi.si/) začnejo pri delu, ne pri modelu. Šele nato ima smisel graditi [AI sistem za podjetje](https://aisistemi.si/pregled-procesa), ki pozna kontekst, podatke in meje procesa.
 
-> **Prepoznate dva ali več znakov?** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-pripravljenosti) V 30 minutah preverimo, ali je vaš prvi AI proces res pripravljen ali samo dobro zveni.
+> **Prepoznate dva ali več znakov?** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-procesa) V 30 minutah preverimo, ali je vaš prvi AI proces res pripravljen ali samo dobro zveni.
 
 ## Kaj lahko naredite pred nakupom novega orodja?
 
@@ -197,7 +198,7 @@ Kaj AI sme narediti sam? Kaj mora človek potrditi? Kdaj se proces ustavi? Kje s
 
 Če na ta vprašanja ne znate odgovoriti, se morate najprej vrniti k zasnovi dela.
 
-Za hiter občutek lahko uporabite tudi [samopreizkus pripravljenosti](https://aisistemi.si/preveri). Namenjen je uvodni orientaciji, da hitreje odprete prava vprašanja.
+Za hiter občutek lahko uporabite tudi [samopreizkus pripravljenosti](https://aisistemi.si/ocena-procesa). Namenjen je uvodni orientaciji, da hitreje odprete prava vprašanja.
 
 ## Kaj si lahko odnesete v ponedeljek zjutraj?
 
@@ -255,8 +256,8 @@ Dokumentni sistem pomaga, ko podjetje ve, kateri dokument nastane v procesu, kdo
 <details>
 <summary>Zakaj mora proces priti pred orodjem pri digitalizaciji podjetja?</summary>
 
-Proces mora priti pred orodjem, ker orodje vedno potrebuje pravila uporabe. CRM, dokumentni sistem, avtomatizacija in AI lahko pospešijo delo, vendar ne morejo sami določiti, kaj je pravilen vhod, kdo odloča o izjemi in kje se konča odgovornost. Če teh pravil ni, bo vsaka ekipa orodje prilagodila svoji razlagi procesa. Posledica so različni zapisi, več preverjanja in manj zaupanja v podatke. Pri digitalizaciji podjetja zato najprej vprašajte, kateri proces želite izboljšati in kaj mora biti po spremembi drugače. Šele nato izbirajte orodje. Ta vrstni red zmanjša tveganje, da kupite sistem, ki tehnično deluje, poslovno pa ne spremeni veliko. Če želite hiter prvi pregled, lahko začnete s [samopreizkusom pripravljenosti](https://aisistemi.si/preveri) ali s [30-minutnim pregledom pripravljenosti](https://aisistemi.si/pregled-pripravljenosti), kjer se pogleda en realen proces in njegova pripravljenost za AI.
+Proces mora priti pred orodjem, ker orodje vedno potrebuje pravila uporabe. CRM, dokumentni sistem, avtomatizacija in AI lahko pospešijo delo, vendar ne morejo sami določiti, kaj je pravilen vhod, kdo odloča o izjemi in kje se konča odgovornost. Če teh pravil ni, bo vsaka ekipa orodje prilagodila svoji razlagi procesa. Posledica so različni zapisi, več preverjanja in manj zaupanja v podatke. Pri digitalizaciji podjetja zato najprej vprašajte, kateri proces želite izboljšati in kaj mora biti po spremembi drugače. Šele nato izbirajte orodje. Ta vrstni red zmanjša tveganje, da kupite sistem, ki tehnično deluje, poslovno pa ne spremeni veliko. Če želite hiter prvi pregled, lahko začnete s [samopreizkusom pripravljenosti](https://aisistemi.si/ocena-procesa) ali s [30-minutnim pregledom pripravljenosti](https://aisistemi.si/pregled-procesa), kjer se pogleda en realen proces in njegova pripravljenost za AI.
 
 </details>
 
-> **Preden izberete naslednje orodje, preverite osnovo.** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-pripravljenosti) Pogledamo en realen proces in pokažemo, kje digitalizacija pomaga ter kje bi samo pospešila zmedo.
+> **Preden izberete naslednje orodje, preverite osnovo.** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-procesa) Pogledamo en realen proces in pokažemo, kje digitalizacija pomaga ter kje bi samo pospešila zmedo.

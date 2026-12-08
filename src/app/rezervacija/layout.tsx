@@ -5,6 +5,7 @@ export const metadata: Metadata = {
   description:
     "Rezervirajte 30-minutni brezplačen pregled procesa. Pogledamo, kje je največja zanka, in skupaj ocenimo, ali ima AI v vašem podjetju danes smisel.",
   alternates: { canonical: "/rezervacija" },
+  robots: { index: false, follow: true },
   openGraph: {
     title: "Rezervacija pogovora | AI Sistemi",
     description:

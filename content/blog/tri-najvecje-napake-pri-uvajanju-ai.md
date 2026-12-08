@@ -10,11 +10,12 @@ secondary_kwds:
   - kako uvesti ai v podjetje
   - ai implementacija
   - uvajanje ai v podjetje
-cta_target: https://aisistemi.si/pregled-pripravljenosti
+cta_target: https://aisistemi.si/pregled-procesa
 tip: SEO+GEO
 author: Jan Špan
 publisher: AI Sistemi
 date: 2026-05-31
+date_modified: 2026-12-08
 status: published
 title_tag: "Napake pri uvajanju AI: 3 pasti za direktorje"
 meta_description: "Napake pri uvajanju AI se začnejo pred orodjem. Preverite tri pasti: platforma brez sistema, preveč procesov in nepripravljen proces."
@@ -52,7 +53,7 @@ Toda dostop še ne pomeni uvedbe.
 
 Tu se začnejo tri napake: platforma brez sistema, preveč procesov brez prvega notranjega prvaka in AI nad procesom, ki še ni pripravljen.
 
-> **Če je prvi AI projekt že odprt, še vedno lahko preverite osnovo.** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-pripravljenosti) Skupaj pogledamo en proces in hitro ločimo dober začetek od dragega ovinka.
+> **Če je prvi AI projekt že odprt, še vedno lahko preverite osnovo.** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-procesa) Skupaj pogledamo en proces in hitro ločimo dober začetek od dragega ovinka.
 
 ## Kaj je napaka 1, kupiti platformo namesto sistema?
 
@@ -70,7 +71,7 @@ Ko tega ni, se AI spremeni v lepo oblikovan generator osnutkov.
 
 To je uporabno za posameznika. Za podjetje pa hitro postane novo ročno delo. Sodelavec mora kopirati podatke iz CRM-ja. Vodja mora preverjati popuste. Direktor mora presojati, ali se je v odgovor prikradel star dogovor. Vse skupaj je hitrejše, vendar ne nujno zanesljivejše.
 
-Zato pri [AI sistemu za podjetje](https://aisistemi.si/pregled-pripravljenosti) ključno vprašanje preseže izbiro modela, ki piše najlepše odgovore. Pomembnejše je, ali ima AI dostop do pravega poslovnega konteksta in ali je vpet v proces, kjer človek še vedno nadzira kritične odločitve.
+Zato pri [AI sistemu za podjetje](https://aisistemi.si/pregled-procesa) ključno vprašanje preseže izbiro modela, ki piše najlepše odgovore. Pomembnejše je, ali ima AI dostop do pravega poslovnega konteksta in ali je vpet v proces, kjer človek še vedno nadzira kritične odločitve.
 
 Zato prvo odločitev usmerite v poslovni rezultat, ki ga mora sistem ponovljivo ustvariti.
 
@@ -124,7 +125,7 @@ Tudi [BCG v poročilu AI at Work 2025](https://www.bcg.com/publications/2025/ai-
 
 Direktorsko vprašanje je zato preprosto: ali AI v tem procesu zmanjšuje ročno preverjanje ali ga samo premika na drugo mesto?
 
-> **Prepoznate eno od treh napak v svojem podjetju?** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-pripravljenosti) V 30 minutah pogledamo, ali je vaš prvi AI proces sistem, poskus ali samo nova platforma.
+> **Prepoznate eno od treh napak v svojem podjetju?** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-procesa) V 30 minutah pogledamo, ali je vaš prvi AI proces sistem, poskus ali samo nova platforma.
 
 ## Kako prepoznate, katera napaka se dogaja pri vas?
 
@@ -156,7 +157,7 @@ Postavite tri sklope vprašanj. Odgovori bodo hitro pokazali, kje se uvajanje AI
 
 Če se pogovor zatakne pri teh vprašanjih, najprej uredite proces. Šele nato dodajte več avtomatizacije.
 
-Za hitro orientacijo lahko uporabite tudi [samopreizkus pripravljenosti](https://aisistemi.si/preveri). Ni nadomestilo za pregled procesa, je pa dober način, da odprete prava vprašanja pred nakupom novega orodja.
+Za hitro orientacijo lahko uporabite tudi [samopreizkus pripravljenosti](https://aisistemi.si/ocena-procesa). Ni nadomestilo za pregled procesa, je pa dober način, da odprete prava vprašanja pred nakupom novega orodja.
 
 ## Kako izgleda boljši prvi korak?
 
@@ -238,4 +239,4 @@ Na več procesov širite šele takrat, ko prvi proces pokaže ponovljiv vzorec. 
 
 </details>
 
-> **Preden kupite novo licenco, preverite prvi proces.** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-pripravljenosti) Pogledamo, kje se vaš AI projekt lahko zatakne in kaj mora stati, preden ga razširite na ekipo.
+> **Preden kupite novo licenco, preverite prvi proces.** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-procesa) Pogledamo, kje se vaš AI projekt lahko zatakne in kaj mora stati, preden ga razširite na ekipo.

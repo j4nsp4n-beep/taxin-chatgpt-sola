@@ -10,11 +10,12 @@ secondary_kwds:
   - claude vs chatgpt
   - chatgpt slovenija podjetje
   - AI orodje za podjetje
-cta_target: https://aisistemi.si/pregled-pripravljenosti
+cta_target: https://aisistemi.si/pregled-procesa
 tip: SEO+GEO
 author: Jan Špan
 publisher: AI Sistemi
 date: 2026-05-31
+date_modified: 2026-12-08
 status: published
 title_tag: "Kateri AI za podjetje: ChatGPT, Claude ali Copilot"
 meta_description: "Kateri AI za podjetje izbrati: ChatGPT, Claude ali Copilot? Primerjava licenc, varnosti, cen in konteksta pred nakupom."
@@ -81,7 +82,7 @@ Spodnja tabela je namenoma praktična. Cene so preverjene 30. 5. 2026 na uradnih
 
 Toda licenca ni uvedba.
 
-> **Primerjava orodij vam ne pove, ali je podjetje pripravljeno.** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-pripravljenosti) V pregledu pogledamo proces, podatke in kontekst, preden kupite napačen paket licenc.
+> **Primerjava orodij vam ne pove, ali je podjetje pripravljeno.** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-procesa) V pregledu pogledamo proces, podatke in kontekst, preden kupite napačen paket licenc.
 
 ## Zakaj primerjava "chatgpt vs copilot" pogosto zavede?
 
@@ -99,7 +100,7 @@ Toda nobeden sam od sebe ne ve, katera stranka ima poseben popust, kdo mora potr
 
 Tu se začne resnična razlika med AI orodjem za podjetje in AI sistemom. Orodje odgovori na vprašanje. Sistem pozna potek dela, dostop do podatkov, pravila odločanja in mejo, kjer mora človek potrditi rezultat.
 
-Na [AI Sistemi](https://aisistemi.si/) temu pravimo [vmesna plast med podjetjem in modelom](https://aisistemi.si/blog/chatgpt-za-slovensko-podjetje). Bolj konkretno: [AI sistem za podjetje](https://aisistemi.si/pregled-pripravljenosti) poveže kontekst, podatke, orodja in procese, da AI ne dela vsakič iz nič.
+Na [AI Sistemi](https://aisistemi.si/) temu pravimo [vmesna plast med podjetjem in modelom](https://aisistemi.si/blog/chatgpt-za-slovensko-podjetje). Bolj konkretno: [AI sistem za podjetje](https://aisistemi.si/pregled-procesa) poveže kontekst, podatke, orodja in procese, da AI ne dela vsakič iz nič.
 
 ## Kdaj je Claude boljša izbira kot ChatGPT?
 
@@ -152,9 +153,9 @@ In potem? Zmeda.
 
 Tu pomaga ločiti dve odločitvi. Prva je izbira licence. Druga je odločitev, kateri proces bo prvi dobil AI podporo. Druga odločitev je pomembnejša, ker določi, kaj sploh merite.
 
-Če še niste prepričani, kje se zatika, lahko najprej naredite kratek diagnostični korak na strani [preveri pripravljenost podjetja za AI](https://aisistemi.si/preveri). Če že veste, da želite zgraditi sistem, je boljši naslednji korak pregled pripravljenosti.
+Če še niste prepričani, kje se zatika, lahko najprej naredite kratek diagnostični korak na strani [preveri pripravljenost podjetja za AI](https://aisistemi.si/ocena-procesa). Če že veste, da želite zgraditi sistem, je boljši naslednji korak pregled pripravljenosti.
 
-> **Če AI ne vidi vašega konteksta, bo vsaka licenca delala preozko.** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-pripravljenosti) Skupaj izberemo en proces in preverimo, kaj mora AI videti, preden ga vključite v delo.
+> **Če AI ne vidi vašega konteksta, bo vsaka licenca delala preozko.** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-procesa) Skupaj izberemo en proces in preverimo, kaj mora AI videti, preden ga vključite v delo.
 
 ## Kako naj se odločijo podjetja različnih velikosti?
 
@@ -255,4 +256,4 @@ Za to ne potrebujete velikega projekta. Začnete lahko majhno. Na primer: en tip
 
 </details>
 
-> **Preden kupite licence, preverite prvi proces.** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-pripravljenosti) V 30 minutah pogledamo, ali potrebujete ChatGPT, Claude, Copilot ali najprej bolj urejen poslovni kontekst.
+> **Preden kupite licence, preverite prvi proces.** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-procesa) V 30 minutah pogledamo, ali potrebujete ChatGPT, Claude, Copilot ali najprej bolj urejen poslovni kontekst.

@@ -15,6 +15,7 @@ export type BlogPostMeta = {
   title: string;
   description: string;
   date: string;
+  dateModified: string;
   author: string;
   publisher: string;
   primaryKeyword?: string;
@@ -111,6 +112,7 @@ function normalizeMeta(slug: string, data: Record<string, unknown>): BlogPostMet
     title: (data.title_tag as string) || (data.title as string) || slug,
     description: (data.meta_description as string) || (data.description as string) || "",
     date: normalizeDate(data.date),
+    dateModified: normalizeDate(data.date_modified || data.last_modified || data.date),
     author: (data.author as string) || "Jan Špan",
     publisher: (data.publisher as string) || "AI Sistemi",
     primaryKeyword: (data.primary_kwd as string) || undefined,

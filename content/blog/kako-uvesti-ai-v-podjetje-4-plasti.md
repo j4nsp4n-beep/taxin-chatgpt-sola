@@ -10,12 +10,13 @@ secondary_kwds:
   - AI strategija za podjetja
   - implementacija AI v podjetju
   - umetna inteligenca podjetje
-cta_target: https://aisistemi.si/pregled-pripravljenosti
+cta_target: https://aisistemi.si/pregled-procesa
 topic: T35, T29
 tip: GEO
 author: Jan Špan
 publisher: AI Sistemi
 date: 2026-05-31
+date_modified: 2026-12-08
 status: published
 title_tag: "Kako uvesti AI v podjetje: 4 plasti uvedbe"
 meta_description: "Kako uvesti AI v podjetje, da ne ostane igrača? Začnite pri procesih, kontekstu, podatkih in šele nato pri orodjih."
@@ -97,9 +98,9 @@ V tem vrstnem redu ima orodje drugačno vlogo: izberete ga šele, ko veste, kate
 
 Včasih je pravo orodje ChatGPT Team. Včasih Copilot. Včasih lokalni AI sistem. Včasih povezava med CRM-jem, dokumenti in agentom, ki pripravi osnutek, človek pa ga potrdi.
 
-Na [AI Sistemi](https://aisistemi.si/) temu pravimo plast med podjetjem in AI. Bolj konkretno: [AI sistem za podjetje](https://aisistemi.si/pregled-pripravljenosti) mora povezati delo, znanje, podatke in orodja, ne samo dodati novo okno za pogovor.
+Na [AI Sistemi](https://aisistemi.si/) temu pravimo plast med podjetjem in AI. Bolj konkretno: [AI sistem za podjetje](https://aisistemi.si/pregled-procesa) mora povezati delo, znanje, podatke in orodja, ne samo dodati novo okno za pogovor.
 
-> **Ne veste, katera plast pri vas manjka prva?** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-pripravljenosti) V pregledu pogledamo en konkreten proces in pokažemo, kje se uvedba AI trenutno zatika.
+> **Ne veste, katera plast pri vas manjka prva?** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-procesa) V pregledu pogledamo en konkreten proces in pokažemo, kje se uvedba AI trenutno zatika.
 
 ## Zakaj je pravi vrstni red procesi, kontekst, podatki, orodja?
 
@@ -162,7 +163,7 @@ Merite preprosto:
 
 Če na ta vprašanja ne morete odgovoriti, uvajanje AI v podjetje nima tal pod nogami. Ima samo navdušenje.
 
-> **Imate proces, pa niste prepričani, ali je pripravljen za AI?** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-pripravljenosti) Skupaj preverimo, ali ima proces dovolj konteksta, podatkov in jasne odgovornosti.
+> **Imate proces, pa niste prepričani, ali je pripravljen za AI?** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-procesa) Skupaj preverimo, ali ima proces dovolj konteksta, podatkov in jasne odgovornosti.
 
 ## Kaj mora pokriti AI strategija za podjetja?
 
@@ -268,4 +269,4 @@ Tako se začne realna AI uvedba.
 
 Manj spektakularno. Bolj uporabno.
 
-> **Bi radi preverili, kje začeti brez novega orodja?** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-pripravljenosti) V 30 minutah pogledamo en vaš proces in ocenimo, katera plast mora priti prva.
+> **Bi radi preverili, kje začeti brez novega orodja?** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-procesa) V 30 minutah pogledamo en vaš proces in ocenimo, katera plast mora priti prva.

@@ -10,12 +10,13 @@ secondary_kwds:
   - umetna inteligenca v slovenščini
   - AI orodja slovenščina
   - brezplačni ChatGPT
-cta_target: https://aisistemi.si/pregled-pripravljenosti
+cta_target: https://aisistemi.si/pregled-procesa
 topic: T18
 tip: SEO+GEO
 author: Jan Špan
 publisher: AI Sistemi
 date: 2026-05-31
+date_modified: 2026-12-08
 status: published
 title_tag: "Brezplačna umetna inteligenca v slovenščini"
 meta_description: "Brezplačna umetna inteligenca v slovenščini ni brez stroška. Preverite, kje podjetje plača s časom, kontekstom in varnostjo."
@@ -71,7 +72,7 @@ To je meja, ki jo podjetja pogosto preskočijo prehitro. Iz "pomaga mi napisati 
 
 Takrat brezplačno orodje ni več samo pomočnik pri pisanju. Postane del procesa, ki ga nihče ni oblikoval.
 
-> **Bi radi vedeli, kje je brezplačna AI pri vas varna?** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-pripravljenosti) V pregledu pogledamo prvi proces, kjer AI lahko pomaga brez nepotrebnega tveganja.
+> **Bi radi vedeli, kje je brezplačna AI pri vas varna?** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-procesa) V pregledu pogledamo prvi proces, kjer AI lahko pomaga brez nepotrebnega tveganja.
 
 ## Kaj brezplačna umetna inteligenca dejansko stane?
 
@@ -150,13 +151,13 @@ Tudi [raziskava HBR, BetterUp Labs in Stanford Social Media Lab](https://hbr.org
 
 Hitro opozorilo: prihranka ne dokazujete z občutkom. Dokazujete ga s procesom.
 
-> **Se vam zdi, da AI prihrani čas, številke pa tega ne pokažejo?** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-pripravljenosti) Skupaj izberemo en proces in izračunamo, kje se čas dejansko izgubi.
+> **Se vam zdi, da AI prihrani čas, številke pa tega ne pokažejo?** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-procesa) Skupaj izberemo en proces in izračunamo, kje se čas dejansko izgubi.
 
 ## Kdaj je čas za sistem namesto brezplačnega orodja?
 
 Ko se isti kontekst ponavlja.
 
-Če sodelavci vsak dan kopirajo enake razlage v brezplačni ChatGPT, je ozko grlo neurejen kontekst. Takrat je smiselno razmišljati o [AI sistemu za podjetje](https://aisistemi.si/pregled-pripravljenosti), ki podatke, pravila in delovni tok poveže v bolj zanesljivo celoto.
+Če sodelavci vsak dan kopirajo enake razlage v brezplačni ChatGPT, je ozko grlo neurejen kontekst. Takrat je smiselno razmišljati o [AI sistemu za podjetje](https://aisistemi.si/pregled-procesa), ki podatke, pravila in delovni tok poveže v bolj zanesljivo celoto.
 
 Drugi znak je neizmerjen prihranek. Vsi imajo občutek, da AI pomaga, nihče pa ne zna povedati, kateri proces je krajši in za koliko.
 
@@ -168,7 +169,7 @@ Od 2. februarja 2025 se uporablja [4. člen EU AI Act](https://digital-strategy.
 
 Peti znak je prenos nazaj v sistem. AI napiše odgovor, potem ga človek kopira v e-pošto, shrani v CRM, dopiše opombo in obvesti sodelavca. Če se rezultat ne vrne v vaš delovni tok, ste dobili hitrejši osnutek, ne pa hitrejšega procesa.
 
-Za hiter prvi občutek lahko uporabite tudi [preverjanje pripravljenosti](https://aisistemi.si/preveri). A pri resnem uvajanju je treba pogledati konkreten proces, podatke in odgovornost.
+Za hiter prvi občutek lahko uporabite tudi [preverjanje pripravljenosti](https://aisistemi.si/ocena-procesa). A pri resnem uvajanju je treba pogledati konkreten proces, podatke in odgovornost.
 
 ## Kaj je pameten naslednji korak?
 
@@ -223,7 +224,7 @@ Tretji del stroška so popravki. En sodelavec popravi vsebino, drugi ton, tretji
 <details>
 <summary>Kako naj podjetje varno uporablja umetno inteligenco v slovenščini?</summary>
 
-Varna uporaba se začne z jasnimi mejami. Podjetje mora določiti, kateri podatki smejo v AI orodje, kateri ne, kdo lahko uporablja osebne račune in kdaj je potreben poslovni paket ali bolj nadzorovan [AI sistem za podjetje](https://aisistemi.si/pregled-pripravljenosti). Umetna inteligenca v slovenščini lahko napiše dober odgovor, vendar to še ne pomeni, da sme videti vsebino ponudbe, pritožbe, pogodbe ali internega zapisa.
+Varna uporaba se začne z jasnimi mejami. Podjetje mora določiti, kateri podatki smejo v AI orodje, kateri ne, kdo lahko uporablja osebne račune in kdaj je potreben poslovni paket ali bolj nadzorovan [AI sistem za podjetje](https://aisistemi.si/pregled-procesa). Umetna inteligenca v slovenščini lahko napiše dober odgovor, vendar to še ne pomeni, da sme videti vsebino ponudbe, pritožbe, pogodbe ali internega zapisa.
 
 Praktično pravilo je, da pri občutljivih nalogah najprej odstranite nepotrebne osebne podatke in poslovne podrobnosti. Nato določite, kdo preveri rezultat in kam se shrani končna različica. Pomembna je tudi AI pismenost. Članek omenja [4. člen EU AI Act](https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers), ki od ponudnikov in uporabnikov AI sistemov zahteva ukrepe za ustrezno raven razumevanja priložnosti, tveganj in meja uporabe. V vsakdanjem delu se to pozna tako, da zaposleni vedo, kdaj je AI pomoč in kdaj tveganje.
 
@@ -247,4 +248,4 @@ Ta način pokaže razliko med občutkom in neto prihrankom. Brezplačna umetna i
 
 </details>
 
-> **Preden izberete novo orodje, preverite proces.** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-pripravljenosti) V 30 minutah pogledamo, ali pri vas manjka orodje, kontekst ali jasen način dela.
+> **Preden izberete novo orodje, preverite proces.** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-procesa) V 30 minutah pogledamo, ali pri vas manjka orodje, kontekst ali jasen način dela.

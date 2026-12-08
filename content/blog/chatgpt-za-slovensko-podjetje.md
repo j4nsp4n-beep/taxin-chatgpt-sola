@@ -11,12 +11,13 @@ secondary_kwds:
   - chatgpt slovensko podjetje
   - chatgpt za podjetja
   - umetna inteligenca podjetje
-cta_target: https://aisistemi.si/pregled-pripravljenosti
+cta_target: https://aisistemi.si/pregled-procesa
 topic: T35
 tip: SEO+GEO
 author: Jan Špan
 publisher: AI Sistemi
 date: 2026-05-29
+date_modified: 2026-12-08
 status: published
 title_tag: "ChatGPT za slovensko podjetje: slovenščina je šele začetek"
 meta_description: "ChatGPT danes dobro piše slovensko, a v podjetju ne pozna vaših strank, procesov in pravil. Štiri pasti ter kaj manjka med njim in vami."
@@ -125,7 +126,7 @@ ChatGPT v tem procesu pokrije morda enega ali dva koraka. Ostalo ostane v vašem
 
 Zato večina slovenskih podjetij po pol leta uporabe ChatGPT-ja ne zna izmeriti prihranka. Ker ga pogosto ni. Pridobitev na enem koraku se izgubi v trenju na dveh drugih.
 
-> **Ne veste, katera od štirih pasti je trenutno največja pri vas?** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-pripravljenosti) V pregledu konkretno pokažem, katera plast trenutno manjka v vašem podjetju.
+> **Ne veste, katera od štirih pasti je trenutno največja pri vas?** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-procesa) V pregledu konkretno pokažem, katera plast trenutno manjka v vašem podjetju.
 
 ## Kaj torej manjka med ChatGPT-jem in vašim podjetjem?
 
@@ -142,7 +143,7 @@ Brez teh štirih plasti je vsak model AI, ne glede na to, kako zmogljiv je, za v
 
 Po podatkih [Eurostata za 2025](https://ec.europa.eu/eurostat/databrowser/view/isoc_eb_ai/default/table?lang=en) je AI uporabljalo 20,21 % slovenskih MSP z 10 do 249 zaposlenimi, kar je malo nad povprečjem EU. Ko pa pogledamo AI tehnologije za avtomatizacijo potekov dela ali pomoč pri odločanju, je delež precej nižji: 2,62 % pri slovenskih MSP in 4,78 % v EU.
 
-Zanimanje torej obstaja. Težje je AI prevesti v delovni proces. To plast gradimo v [AI Sistemi](https://aisistemi.si/) z [AI sistemom za podjetje](https://aisistemi.si/pregled-pripravljenosti).
+Zanimanje torej obstaja. Težje je AI prevesti v delovni proces. To plast gradimo v [AI Sistemi](https://aisistemi.si/) z [AI sistemom za podjetje](https://aisistemi.si/pregled-procesa).
 
 ## Kako prepoznati, da je vaš ChatGPT samo še en zavihek?
 
@@ -158,7 +159,7 @@ Pet simptomov. Če jih prepoznate več kot dva, vaš ChatGPT trenutno ne deluje 
 
 ChatGPT pri tem ni glavni krivec. Pod njim manjka kontekstna plast.
 
-> **Ste prepoznali več kot dva simptoma?** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-pripravljenosti) Skupaj pogledamo, kateri proces je najbližje, da ga premaknemo na sistemsko raven.
+> **Ste prepoznali več kot dva simptoma?** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-procesa) Skupaj pogledamo, kateri proces je najbližje, da ga premaknemo na sistemsko raven.
 
 ## Kaj narediti zdaj?
 
@@ -194,4 +195,4 @@ Dokler tega nekdo ne naredi, bo vaš ChatGPT ostal še en zavihek. Govoril bo sl
 
 Štiri plasti pod njim (kontekst, podatki, orodja, procesi) niso dodatna funkcionalnost. So pogoj, da AI v podjetju sploh deluje.
 
-> **Kaj bi se zgodilo, če bi imel ChatGPT vaš kontekst zbran na enem mestu?** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-pripravljenosti) V 30 minutah konkretno pokažem, kako bi bilo to videti pri vas.
+> **Kaj bi se zgodilo, če bi imel ChatGPT vaš kontekst zbran na enem mestu?** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-procesa) V 30 minutah konkretno pokažem, kako bi bilo to videti pri vas.

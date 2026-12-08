@@ -208,7 +208,7 @@ function Navbar() {
           <img src="/brand/aisistemi-wordmark.png" alt="AI Sistemi" width={1265} height={281} className="h-12 w-auto" />
         </Link>
         <nav className="hidden gap-8 md:flex">
-          {[["Kako poteka", "#kako-poteka"], ["Razvojna pot", "#razvojna-pot"], ["Za koga", "#za-koga"], ["FAQ", "#faq"]].map(([l, href]) => (
+          {[["Kako poteka", "#kako-poteka"], ["Za koga", "#za-koga"], ["Blog", "/blog"], ["Ocena procesa", "/ocena-procesa"]].map(([l, href]) => (
             <Link key={l} href={href} className="text-sm text-slate-500 hover:text-slate-900 transition">
               {l}
             </Link>
@@ -269,7 +269,7 @@ export default function PregledProcesa() {
                   Brezplačen Pregled Procesa
                 </a>
                 <a
-                  href="/preveri"
+                  href="/ocena-procesa"
                   className="rounded-full border border-slate-300 px-7 py-3 text-sm font-semibold text-slate-600 hover:border-slate-400 hover:text-slate-900 transition"
                 >
                   Preverite pripravljenost →
@@ -278,7 +278,7 @@ export default function PregledProcesa() {
             </FadeIn>
             <FadeIn delay={0.28}>
               <p className="mt-5 text-sm text-slate-400">
-                Za en konkreten proces. Brez splošnega AI svetovanja. 60–90 min.
+                Za en konkreten proces. Brez splošnega AI svetovanja. 30 min.
               </p>
             </FadeIn>
           </div>
@@ -430,7 +430,7 @@ export default function PregledProcesa() {
 
           <FadeIn delay={0.35}>
             <p className="mt-10 text-center text-sm text-slate-400">
-              60–90 minut za en proces.
+              30 minut za en proces.
             </p>
           </FadeIn>
         </div>
@@ -697,7 +697,7 @@ export default function PregledProcesa() {
                 izvedba, da ima uvedba AI smisel.
               </p>
               <a
-                href="/preveri"
+                href="/ocena-procesa"
                 className="mt-8 inline-block rounded-full bg-[#ff5722] px-8 py-3.5 text-sm font-semibold text-white transition hover:bg-[#ff4500]"
               >
                 Preverite pripravljenost procesa →
@@ -749,7 +749,7 @@ export default function PregledProcesa() {
               },
               {
                 q: "Koliko časa traja pregled?",
-                a: "En pogovor, 60–90 minut. Fokusiramo se na en proces. Prinesemo strukturirani vprašalnik in na koncu zapišemo priporočilo.",
+                a: "En pogovor, 30 minut. Fokusiramo se na en proces. Prinesemo strukturirani vprašalnik in na koncu zapišemo priporočilo.",
               },
               {
                 q: "Za katere procese je pregled primeren?",
@@ -794,7 +794,7 @@ export default function PregledProcesa() {
             </h2>
             <p className="mx-auto mt-6 max-w-lg text-lg text-white/50">
               Izberite en proces, kjer sumite, da se največ časa izgublja za
-              usklajevanje, pripravo in prenos konteksta. V 60–90 minutah
+              usklajevanje, pripravo in prenos konteksta. V 30 minutah
               ugotovimo, ali je AI pilot smiseln in kaj je naslednji korak.
             </p>
 
@@ -803,7 +803,7 @@ export default function PregledProcesa() {
               <ol className="space-y-2">
                 {[
                   "Kratka prijava — poveste, kateri proces vas zanima",
-                  "60–90 min pregled — skupaj razstavimo proces na korake",
+                  "30 min pregled — skupaj razstavimo proces na korake",
                   "Pisno priporočilo — ali pilot, ureditev procesa ali zakaj AI trenutno ni prava pot",
                 ].map((step, i) => (
                   <li key={i} className="flex items-start gap-3 text-sm text-white/40">
@@ -822,7 +822,7 @@ export default function PregledProcesa() {
                 Brezplačen Pregled Procesa
               </a>
               <a
-                href="/preveri"
+                href="/ocena-procesa"
                 className="rounded-full border border-white/20 px-8 py-3.5 text-sm font-semibold text-white/60 hover:border-white/40 hover:text-white transition"
               >
                 Preverite pripravljenost →
@@ -836,8 +836,13 @@ export default function PregledProcesa() {
       </section>
 
       {/* ══ FOOTER ══ */}
-      <footer className="border-t border-white/8 bg-slate-900 px-6 py-8 text-center text-sm text-white/20">
-        © {new Date().getFullYear()} AI Sistemi
+      <footer className="border-t border-white/8 bg-slate-900 px-6 py-8 text-center text-sm text-white/40">
+        <nav className="mb-4 flex flex-wrap justify-center gap-6">
+          <Link href="/blog" className="transition hover:text-white/70">Blog</Link>
+          <Link href="/ocena-procesa" className="transition hover:text-white/70">Ocena procesa</Link>
+          <Link href="/pregled-procesa" className="transition hover:text-white/70">Pregled procesa</Link>
+        </nav>
+        <p className="text-white/20">© {new Date().getFullYear()} AI Sistemi</p>
       </footer>
     </div>
   );

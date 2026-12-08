@@ -142,8 +142,8 @@ const organizationJsonLd = {
           "@type": "Service",
           name: "Pregled pripravljenosti za AI",
           description:
-            "30-minutni pregled, ki pokaže katera od štirih plasti (procesi, podatki, kontekst, orodja) trenutno manjka v podjetju.",
-          url: `${SITE_URL}/pregled-pripravljenosti`,
+            "30-minutni človeški pregled enega konkretnega procesa, ki pokaže pogoje za varen prvi AI preizkus.",
+          url: `${SITE_URL}/pregled-procesa`,
         },
       },
       {
@@ -153,7 +153,7 @@ const organizationJsonLd = {
           name: "AI sistem za podjetje",
           description:
             "Postavitev kontekstne plasti, ki poveže procese, podatke in orodja v eno operativno plast za celotno podjetje.",
-          url: `${SITE_URL}/pregled-pripravljenosti`,
+          url: `${SITE_URL}/pregled-procesa`,
         },
       },
       {

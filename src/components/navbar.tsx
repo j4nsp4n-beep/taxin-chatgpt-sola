@@ -4,10 +4,10 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 
 const links = [
-  { href: "#pristop", label: "Pristop" },
-  { href: "#pregled", label: "Pregled" },
-  { href: "#za-koga", label: "Za koga" },
-  { href: "#faq", label: "FAQ" },
+  { href: "/#pristop", label: "Pristop" },
+  { href: "/#za-koga", label: "Za koga" },
+  { href: "/blog", label: "Blog" },
+  { href: "/ocena-procesa", label: "Ocena procesa" },
 ];
 
 export function Navbar() {
@@ -53,10 +53,10 @@ export function Navbar() {
         </nav>
 
         <Link
-          href="/rezervacija"
+          href="/pregled-procesa"
           className="w-[9.5rem] shrink-0 rounded-full bg-[#ff5722] px-3 py-2 text-center text-xs font-semibold leading-tight text-white transition hover:bg-[#ff4500] sm:w-auto sm:px-4 sm:text-sm sm:leading-normal"
         >
-          Brezplačen Pregled Procesa
+          Pregled procesa
         </Link>
       </div>
     </header>

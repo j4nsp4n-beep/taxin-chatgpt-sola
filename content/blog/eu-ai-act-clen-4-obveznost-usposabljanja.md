@@ -10,11 +10,12 @@ secondary_kwds:
   - usposabljanje zaposlenih ai
   - ai literacy obveznost
   - umetna inteligenca zakonodaja
-cta_target: https://aisistemi.si/pregled-pripravljenosti
+cta_target: https://aisistemi.si/pregled-procesa
 tip: GEO
 author: Jan Špan
 publisher: AI Sistemi
 date: 2026-05-31
+date_modified: 2026-12-08
 status: published
 title_tag: "EU AI Act Slovenija: člen 4 in AI pismenost"
 meta_description: "EU AI Act Slovenija: kaj člen 4 zahteva od podjetij, kdaj velja AI pismenost in kako pripraviti usposabljanje zaposlenih."
@@ -52,7 +53,7 @@ Tu se pokaže prava teža člena 4.
 
 Zakon ne zahteva popolnosti. Zahteva razumne ukrepe glede na kontekst, znanje, izkušnje, namen uporabe in ljudi, na katere AI vpliva.
 
-> **Niste prepričani, ali vaša trenutna uporaba AI že odpira obveznost člena 4?** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-pripravljenosti) Pregledamo en konkreten proces, orodja in vloge, kjer AI že sodeluje pri delu.
+> **Niste prepričani, ali vaša trenutna uporaba AI že odpira obveznost člena 4?** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-procesa) Pregledamo en konkreten proces, orodja in vloge, kjer AI že sodeluje pri delu.
 
 ## Kdaj se je obveznost začela uporabljati v Sloveniji?
 
@@ -114,9 +115,9 @@ To so sodelavci, ki pripravljajo navodila za druge, gradijo predloge, povezujejo
 
 Tu je poudarek drugje. Vodje morajo vedeti, kje AI spreminja proces in odgovornost. HR mora urediti usposabljanja in vloge. IT mora razumeti varnost, dostop in dovoljena orodja. Compliance mora videti dokazila, politike in tveganja.
 
-Pri tem pomaga sistemski pristop. Če AI ostane raztresen po osebnih računih, ni jasno, kdo kaj uporablja. Če ga vpeljete skozi proces, se znanje lažje poveže z odgovornostjo. Zato ima [AI sistem za podjetje](https://aisistemi.si/pregled-pripravljenosti) največ smisla tam, kjer poveže orodja, podatke, pravila in človeški pregled.
+Pri tem pomaga sistemski pristop. Če AI ostane raztresen po osebnih računih, ni jasno, kdo kaj uporablja. Če ga vpeljete skozi proces, se znanje lažje poveže z odgovornostjo. Zato ima [AI sistem za podjetje](https://aisistemi.si/pregled-procesa) največ smisla tam, kjer poveže orodja, podatke, pravila in človeški pregled.
 
-> **Imate AI v ekipah, vendar nimate pregleda nad vlogami in pravili?** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-pripravljenosti) V kratkem pregledu razdelimo uporabo AI po vlogah in določimo prvo raven usposabljanja.
+> **Imate AI v ekipah, vendar nimate pregleda nad vlogami in pravili?** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-procesa) V kratkem pregledu razdelimo uporabo AI po vlogah in določimo prvo raven usposabljanja.
 
 ## Kaj je realen 30-dnevni načrt za člen 4?
 
@@ -150,7 +151,7 @@ To je praktična AI literacy obveznost.
 
 Ne začne se v učilnici. Začne se pri delu, kjer AI že spreminja odločitev, dokument ali komunikacijo.
 
-Če želite hitro videti, kje ste danes, lahko uporabite tudi [kratek preveritveni vprašalnik](https://aisistemi.si/preveri). Ni nadomestilo za pravno presojo, je pa uporaben prvi pogled na procese, podatke, orodja in odgovornost.
+Če želite hitro videti, kje ste danes, lahko uporabite tudi [kratek preveritveni vprašalnik](https://aisistemi.si/ocena-procesa). Ni nadomestilo za pravno presojo, je pa uporaben prvi pogled na procese, podatke, orodja in odgovornost.
 
 ## Kaj pa kazni in nadzor?
 
@@ -234,4 +235,4 @@ En lastnik. Ena pravila. En dokaz usposabljanja.
 
 Potem širite.
 
-> **Če želite člen 4 urediti brez panike, začnite pri dejanski uporabi AI.** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-pripravljenosti) Skupaj naredimo prvi zemljevid orodij, vlog in dokazov, ki jih podjetje potrebuje za odgovorno uporabo AI.
+> **Če želite člen 4 urediti brez panike, začnite pri dejanski uporabi AI.** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-procesa) Skupaj naredimo prvi zemljevid orodij, vlog in dokazov, ki jih podjetje potrebuje za odgovorno uporabo AI.

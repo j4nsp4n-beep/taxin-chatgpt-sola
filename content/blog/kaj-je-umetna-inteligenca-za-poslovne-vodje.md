@@ -10,7 +10,7 @@ secondary_kwds:
   - umetna inteligenca za podjetja
   - kaj je AI
   - umetna inteligenca primeri
-cta_target: https://aisistemi.si/pregled-pripravljenosti
+cta_target: https://aisistemi.si/pregled-procesa
 topic:
   - T02
   - T33
@@ -18,6 +18,7 @@ tip: SEO+GEO
 author: Jan Špan
 publisher: AI Sistemi
 date: 2026-05-31
+date_modified: 2026-12-08
 status: published
 title_tag: "Kaj je umetna inteligenca za poslovne vodje"
 meta_description: "Kaj je umetna inteligenca v podjetju? Praktična definicija za vodje: kontekst, odločitve, procesi in primeri uporabe AI."
@@ -73,7 +74,7 @@ Pomeni razumevanje procesa. Kje nastane vhod? Kdo ga pripravi? Kdo preveri izhod
 
 Splošna definicija vam tega ne pove. Poslovna definicija mora.
 
-> **Bi radi vedeli, ali je vaš proces sploh pripravljen na AI?** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-pripravljenosti) V pregledu pogledamo, kateri del vašega dela ima dovolj konteksta, pravil in odgovornosti za smiselno uporabo AI.
+> **Bi radi vedeli, ali je vaš proces sploh pripravljen na AI?** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-procesa) V pregledu pogledamo, kateri del vašega dela ima dovolj konteksta, pravil in odgovornosti za smiselno uporabo AI.
 
 ## Katere štiri stvari mora vodja videti pri vsakem AI primeru?
 
@@ -114,9 +115,9 @@ V praksi se zatakne pri zemljevidu.
 
 Podjetje ima informacije razpršene po e-pošti, Drive-u, CRM-ju, ERP-ju, mapah in glavah posameznikov. AI brez zemljevida po teh virih ne more vedeti, kam pogledati. Zato boljši model pogosto ne reši težave. Reši jo [urejen kontekst](https://aisistemi.si/blog/zakaj-ai-halucinira-kontekstno-breme).
 
-To je tudi razlog, zakaj pri [AI Sistemi](https://aisistemi.si/) govorimo o plasti med podjetjem in modelom. [AI sistem za podjetje](https://aisistemi.si/pregled-pripravljenosti) mora razumeti znanje, podatke, orodja in procese, drugače ostane samo še eno mesto, kamor človek ročno prenaša informacije.
+To je tudi razlog, zakaj pri [AI Sistemi](https://aisistemi.si/) govorimo o plasti med podjetjem in modelom. [AI sistem za podjetje](https://aisistemi.si/pregled-procesa) mora razumeti znanje, podatke, orodja in procese, drugače ostane samo še eno mesto, kamor človek ročno prenaša informacije.
 
-> **Imate primere, nimate pa jasnega zaporedja?** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-pripravljenosti) Skupaj izberemo prvi proces, kjer ima AI dovolj konteksta za uporaben rezultat.
+> **Imate primere, nimate pa jasnega zaporedja?** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-procesa) Skupaj izberemo prvi proces, kjer ima AI dovolj konteksta za uporaben rezultat.
 
 ## Kje se podjetja najpogosteje zmotijo pri razumevanju AI?
 
@@ -212,8 +213,8 @@ Prvi primer uporabe AI naj bo proces, ki se ponavlja, ima jasen začetek in kone
 <details>
 <summary>Kdaj podjetje potrebuje AI sistem namesto posameznega orodja?</summary>
 
-Podjetje potrebuje AI sistem takrat, ko posamezna uporaba orodja ne zadošča več za ponovljivo in varno delo. To se pogosto pokaže pri razpršenih informacijah: del podatkov je v e-pošti, del v CRM-ju, del v dokumentih, nekaj pa v glavah sodelavcev. Posamezno orodje lahko pomaga človeku pri enem pogovoru, vendar težko zagotovi, da vsi uporabljajo iste vire, pravila in meje odgovornosti. [AI sistem za podjetje](https://aisistemi.si/pregled-pripravljenosti) mora povezati znanje, podatke, orodja in proces, da izhodi niso odvisni samo od spretnosti posameznika. Poslovni vodje naj o sistemu razmišljajo, ko želijo doslednost, sledljivost in ponovljivost za ekipo in stranke. Takrat vprašanje ni več samo, katero AI orodje je najboljše, ampak kako bo umetna inteligenca vpeta v dejanski potek dela.
+Podjetje potrebuje AI sistem takrat, ko posamezna uporaba orodja ne zadošča več za ponovljivo in varno delo. To se pogosto pokaže pri razpršenih informacijah: del podatkov je v e-pošti, del v CRM-ju, del v dokumentih, nekaj pa v glavah sodelavcev. Posamezno orodje lahko pomaga človeku pri enem pogovoru, vendar težko zagotovi, da vsi uporabljajo iste vire, pravila in meje odgovornosti. [AI sistem za podjetje](https://aisistemi.si/pregled-procesa) mora povezati znanje, podatke, orodja in proces, da izhodi niso odvisni samo od spretnosti posameznika. Poslovni vodje naj o sistemu razmišljajo, ko želijo doslednost, sledljivost in ponovljivost za ekipo in stranke. Takrat vprašanje ni več samo, katero AI orodje je najboljše, ampak kako bo umetna inteligenca vpeta v dejanski potek dela.
 
 </details>
 
-> **Če mora AI pomagati pri delu, najprej preverite delo.** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-pripravljenosti) V 30 minutah pogledamo, kateri proces je pri vas najbližje pametni in varni uporabi AI.
+> **Če mora AI pomagati pri delu, najprej preverite delo.** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-procesa) V 30 minutah pogledamo, kateri proces je pri vas najbližje pametni in varni uporabi AI.

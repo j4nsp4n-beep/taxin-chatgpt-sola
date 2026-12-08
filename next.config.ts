@@ -7,6 +7,13 @@ const noIndexHeaders = [
   },
 ];
 
+const utilityNoIndexHeaders = [
+  {
+    key: "X-Robots-Tag",
+    value: "noindex, follow, noarchive",
+  },
+];
+
 const securityHeaders = [
   {
     key: "Content-Security-Policy",
@@ -30,13 +37,23 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       {
+        source: "/preveri",
+        destination: "/ocena-procesa",
+        permanent: true,
+      },
+      {
+        source: "/pregled-pripravljenosti",
+        destination: "/pregled-procesa",
+        permanent: true,
+      },
+      {
         source: "/7-dnevni-ai-audit",
-        destination: "/pregled-pripravljenosti",
+        destination: "/pregled-procesa",
         permanent: true,
       },
       {
         source: "/ai-sistem-za-podjetje",
-        destination: "/pregled-pripravljenosti",
+        destination: "/pregled-procesa",
         permanent: true,
       },
     ];
@@ -69,6 +86,14 @@ const nextConfig: NextConfig = {
       },
       {
         source: "/mg-consult/ai-kot-generator-prihrankov/:path*",
+        headers: noIndexHeaders,
+      },
+      {
+        source: "/rezervacija",
+        headers: utilityNoIndexHeaders,
+      },
+      {
+        source: "/v7/:path*",
         headers: noIndexHeaders,
       },
     ];

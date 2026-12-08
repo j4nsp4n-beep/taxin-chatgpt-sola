@@ -10,7 +10,7 @@ secondary_kwds:
   - halucinacije umetna inteligenca
   - ChatGPT halucinacije
   - kontekst AI
-cta_target: https://aisistemi.si/preveri
+cta_target: https://aisistemi.si/ocena-procesa
 topic:
   - T39
   - T04
@@ -18,6 +18,7 @@ tip: GEO
 author: Jan Špan
 publisher: AI Sistemi
 date: 2026-05-31
+date_modified: 2026-12-08
 status: published
 title_tag: "AI brez halucinacij: zakaj kontekst odloča"
 meta_description: "AI brez halucinacij se ne začne pri novem modelu, ampak pri urejenem kontekstu. Zakaj AI halucinira in kaj mora podjetje urediti."
@@ -71,7 +72,7 @@ Kje se je zgodila napaka?
 
 Del odgovornosti je pri modelu. Večji del je pri sistemu, ki konteksta ni pripeljal do modela.
 
-> **Ne veste, ali vaš AI dela na slepo?** [Preverite pripravljenost procesa na AI.](https://aisistemi.si/preveri) V treh minutah vidite, ali imate urejene podatke, kontekst, orodja in proces.
+> **Ne veste, ali vaš AI dela na slepo?** [Preverite pripravljenost procesa na AI.](https://aisistemi.si/ocena-procesa) V treh minutah vidite, ali imate urejene podatke, kontekst, orodja in proces.
 
 ## Kje se v podjetju začne kontekstno breme?
 
@@ -125,7 +126,7 @@ Počakajte, še eno stvar: vir ni enako odločitev.
 
 AI lahko najde dokument, vendar še vedno ne ve, ali je dokument zadnja verzija, ali velja za to stranko in ali ga sme uporabiti v odgovoru. Zato podjetje potrebuje več kot knjižnico datotek. Potrebuje način, da AI razume status, pravila in odgovornost.
 
-Zato ima [AI sistem za podjetje](https://aisistemi.si/pregled-pripravljenosti) smisel šele takrat, ko ne rešuje samo pisanja, ampak tudi pot konteksta do odgovora.
+Zato ima [AI sistem za podjetje](https://aisistemi.si/pregled-procesa) smisel šele takrat, ko ne rešuje samo pisanja, ampak tudi pot konteksta do odgovora.
 
 ## Kako veste, da model dela na slepo?
 
@@ -149,7 +150,7 @@ Zato mora podjetje zastaviti bolj praktično vprašanje kot "zakaj AI halucinira
 
 Kje natančno ga silimo ugibati?
 
-> **Želite hitro videti, kje vam manjka kontekst?** [Preverite pripravljenost procesa na AI.](https://aisistemi.si/preveri) Rezultat pokaže, ali težava leži v podatkih, kontekstu, orodjih ali procesu.
+> **Želite hitro videti, kje vam manjka kontekst?** [Preverite pripravljenost procesa na AI.](https://aisistemi.si/ocena-procesa) Rezultat pokaže, ali težava leži v podatkih, kontekstu, orodjih ali procesu.
 
 ## Kaj urediti pred izbiro novega modela?
 
@@ -245,7 +246,7 @@ A RAG sam po sebi še ne reši celotnega konteksta AI. Iskanje lahko najde dokum
 
 AI ne dela na slepo, ko ima pred odgovorom dostop do virov, ki dejansko odločajo o nalogi. Pri poslovnih procesih so to lahko zadnji veljavni dokumenti, potrjeni ceniki, CRM status, pomembni dogovori iz e-pošte, zapisniki sestankov, pravila odločanja in interni postopki. Pomembno je tudi, da so viri označeni po zanesljivosti, datumu in veljavnosti, saj dokument z naslovom "končna verzija" ni nujno zadnji uporaben vir.
 
-Pri [AI sistemu za podjetje](https://aisistemi.si/pregled-pripravljenosti) je zato bistveno vprašanje, kako podatki, kontekst, orodja in proces skupaj pripeljejo pravo podlago do odgovora. Če mora človek vsakokrat ročno iskati dokumente, jih krajšati, lepiti v pogovor in nato preverjati še v treh drugih orodjih, kontekstno breme ostane pri človeku. Boljši cilj je, da sistem že pred odgovorom ve, kateri viri so relevantni in katere meje mora AI spoštovati.
+Pri [AI sistemu za podjetje](https://aisistemi.si/pregled-procesa) je zato bistveno vprašanje, kako podatki, kontekst, orodja in proces skupaj pripeljejo pravo podlago do odgovora. Če mora človek vsakokrat ročno iskati dokumente, jih krajšati, lepiti v pogovor in nato preverjati še v treh drugih orodjih, kontekstno breme ostane pri človeku. Boljši cilj je, da sistem že pred odgovorom ve, kateri viri so relevantni in katere meje mora AI spoštovati.
 
 </details>
 
@@ -257,4 +258,4 @@ Prepoznate jo tudi po tem, da AI dobro deluje samo pri osebi, ki proces že zelo
 
 </details>
 
-> **Če želite manj halucinacij, začnite pri enem procesu.** [Preverite pripravljenost procesa na AI.](https://aisistemi.si/preveri) Test vam pokaže, ali ima vaš proces dovolj urejen kontekst, da AI ne dela na slepo.
+> **Če želite manj halucinacij, začnite pri enem procesu.** [Preverite pripravljenost procesa na AI.](https://aisistemi.si/ocena-procesa) Test vam pokaže, ali ima vaš proces dovolj urejen kontekst, da AI ne dela na slepo.
