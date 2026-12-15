@@ -17,6 +17,7 @@ const routes: {
   { path: "/pregled-procesa", priority: 0.9, changeFrequency: "monthly", lastModified: STATIC_LAST_MODIFIED },
   { path: "/ocena-procesa", priority: 0.9, changeFrequency: "monthly", lastModified: STATIC_LAST_MODIFIED },
   { path: "/blog", priority: 0.8, changeFrequency: "weekly", lastModified: STATIC_LAST_MODIFIED },
+  { path: "/o-nas", priority: 0.7, changeFrequency: "monthly", lastModified: "2026-12-15" },
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

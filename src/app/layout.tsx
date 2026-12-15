@@ -79,7 +79,8 @@ const personJsonLd = {
   name: "Jan Špan",
   jobTitle: "Ustanovitelj AI Sistemi",
   worksFor: { "@id": ORG_ID },
-  url: SITE_URL,
+  url: `${SITE_URL}/o-nas`,
+  image: `${SITE_URL}/brand/jan-span.jpg`,
   sameAs: ["https://www.linkedin.com/in/jan-span/"],
   knowsAbout: [
     "Kontekstna plast AI",
@@ -96,7 +97,6 @@ const organizationJsonLd = {
   "@type": "ProfessionalService",
   "@id": ORG_ID,
   name: "AI Sistemi",
-  alternateName: "AI Sistemi (JS Solutions)",
   url: SITE_URL,
   logo: {
     "@type": "ImageObject",
@@ -132,7 +132,7 @@ const organizationJsonLd = {
     "RAG sistemi za podjetja",
     "Standardizacija poslovnih procesov",
     "AI za slovenska podjetja",
-    "Pregled pripravljenosti za AI",
+    "Pregled procesa pred uvedbo AI",
     "AI agentske platforme",
     "Procesna avtomatizacija z AI",
   ],
@@ -142,21 +142,25 @@ const organizationJsonLd = {
     itemListElement: [
       {
         "@type": "Offer",
+        price: "0",
+        priceCurrency: "EUR",
         itemOffered: {
           "@type": "Service",
-          name: "Pregled pripravljenosti za AI",
+          name: "Ocena procesa",
           description:
-            "30-minutni človeški pregled enega konkretnega procesa, ki pokaže pogoje za varen prvi AI preizkus.",
-          url: `${SITE_URL}/pregled-procesa`,
+            "Samopostrežna predhodna ocena enega ponavljajočega se procesa: pogostost, človeški pregled in posledice napake.",
+          url: `${SITE_URL}/ocena-procesa`,
         },
       },
       {
         "@type": "Offer",
+        price: "0",
+        priceCurrency: "EUR",
         itemOffered: {
           "@type": "Service",
-          name: "AI sistem za podjetje",
+          name: "Pregled procesa",
           description:
-            "Postavitev kontekstne plasti, ki poveže procese, podatke in orodja v eno operativno plast za celotno podjetje.",
+            "Brezplačen 30-minutni človeški pregled enega konkretnega procesa, ki pokaže, ali je AI smiseln naslednji korak.",
           url: `${SITE_URL}/pregled-procesa`,
         },
       },
@@ -166,14 +170,17 @@ const organizationJsonLd = {
           "@type": "Service",
           name: "AI sistem za direktorja",
           description:
-            "CEO Command Center: AI plast za direktorja, ki vidi vse pomembno o podjetju na enem mestu.",
+            "Zasebna operativna plast za lastnika in direktorja, ki poveže mail, koledar, dokumente, CRM in projekte.",
           url: `${SITE_URL}/ai-sistem-za-direktorja`,
         },
       },
     ],
   },
   founder: { "@id": PERSON_ID },
-  sameAs: ["https://www.linkedin.com/in/jan-span/"],
+  sameAs: [
+    "https://www.linkedin.com/in/jan-span/",
+    "https://www.google.com/maps?cid=7633321289363677384",
+  ],
 };
 
 const websiteJsonLd = {

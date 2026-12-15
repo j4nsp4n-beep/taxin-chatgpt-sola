@@ -8,6 +8,7 @@ const links = [
   { href: "/#za-koga", label: "Za koga" },
   { href: "/blog", label: "Blog" },
   { href: "/ocena-procesa", label: "Ocena procesa" },
+  { href: "/o-nas", label: "O nas" },
 ];
 
 export function Navbar() {

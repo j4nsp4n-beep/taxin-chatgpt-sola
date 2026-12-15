@@ -1032,6 +1032,9 @@ export default function PregledPripravljenosti() {
           <Link href="/pregled-procesa" className="transition hover:text-white/70">
             Pregled procesa
           </Link>
+          <Link href="/o-nas" className="transition hover:text-white/70">
+            O nas
+          </Link>
         </nav>
         <p className="text-white/20">© {new Date().getFullYear()} AI Sistemi</p>
       </footer>
