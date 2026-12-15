@@ -10,11 +10,11 @@ const description =
   "AI Sistemi je delo Jana Špana. Podjetjem povežemo procese, podatke, kontekst in orodja v AI sistem, ki pozna podjetje. Delamo po vsej Sloveniji.";
 
 export const metadata: Metadata = {
-  title: "O nas: Jan Špan in AI Sistemi",
+  title: "O nas: Jan Špan",
   description,
   alternates: { canonical: PAGE_URL },
   openGraph: {
-    title: "O nas: Jan Špan in AI Sistemi",
+    title: "O nas: Jan Špan",
     description,
     url: PAGE_URL,
     type: "profile",
