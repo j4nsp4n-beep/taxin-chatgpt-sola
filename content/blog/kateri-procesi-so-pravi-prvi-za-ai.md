@@ -100,6 +100,8 @@ Vprašajte:
 6. Ali zna odgovorna oseba proces jasno razložiti?
 7. Ali so izjeme omejene, namesto da predstavljajo večino dela?
 
+<figure class="blog-figure"><img src="/blog-images/kateri-procesi-detajl.webp" alt="Kartice s kontrolnimi vprašanji na steni, ena označena s kljukico, druga s križcem" width="1536" height="1024" loading="lazy" /><figcaption>En resen »ne« pretehta več odgovorov »da«.</figcaption></figure>
+
 Sedem odgovorov ni sedem enakovrednih točk.
 
 Proces se lahko ponavlja vsak dan, ima stabilne podatke in jasen izhod. Če nihče ne pregleda rezultata pred pošiljanjem stranki, je to lahko ustavitveni pogoj. Enako velja, kadar napake ne morete odkriti pred finančno, pravno ali varnostno posledico.
@@ -111,6 +113,8 @@ Na drugi strani en rumen odgovor še ne pomeni zavrnitve. Razpršene vire je mor
 Če je proces odvisen od stavka »to je vsakič drugače«, ga razdelite. Morda je standardni del primeren za AI, izjeme pa ostanejo pri človeku. Če tega reza ne morete narediti, proces še ni dober prvi kandidat. Članek o [digitalizaciji podjetja brez jasnih procesov](https://aisistemi.si/blog/digitalizacija-podjetja-brez-procesov) podrobneje pokaže, zakaj tehnologija takšne zmede ne odpravi sama.
 
 ## Kje se preliminarni filter konča in začne G0?
+
+<figure class="blog-figure"><img src="/blog-images/kateri-procesi-shema.webp" alt="Shema v petih korakih: kandidat, Ocena procesa s petimi vhodi, sedem vprašanj za ustavitvene pogoje, človeška G0 kvalifikacija in en omejen pilot" width="1600" height="900" loading="lazy" /><figcaption>Od kandidata do prvega nadzorovanega preizkusa. Primernost vedno potrdi človek.</figcaption></figure>
 
 G0 je kvalifikacijska meja za en nadzorovan poslovni rezultat. Potrdi jo človek v F0 pregledu procesa.
 
