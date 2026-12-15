@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 
 const links = [
-  { href: "/#pristop", label: "Pristop" },
+  { href: "/#kako-poteka", label: "Pristop" },
   { href: "/#za-koga", label: "Za koga" },
   { href: "/blog", label: "Blog" },
   { href: "/ocena-procesa", label: "Ocena procesa" },

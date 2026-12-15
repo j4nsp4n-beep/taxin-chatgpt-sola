@@ -111,7 +111,7 @@ export default function DirectorPage() {
                 href="/pregled-procesa"
                 className="rounded-full border border-slate-300 px-6 py-3 text-sm font-semibold text-slate-700 transition hover:border-slate-900 hover:text-slate-900"
               >
-                Načrt uvedbe AI
+                Kako poteka pregled
               </Link>
             </div>
           </div>
@@ -282,7 +282,7 @@ export default function DirectorPage() {
                 href="/pregled-procesa"
                 className="rounded-full border border-white/30 px-6 py-3 text-sm font-semibold text-white transition hover:border-white"
               >
-                Načrt uvedbe AI
+                Kako poteka pregled
               </Link>
             </div>
           </div>
