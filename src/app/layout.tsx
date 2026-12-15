@@ -13,6 +13,10 @@ export const metadata: Metadata = {
   description:
     "Za podjetja gradimo AI delovna okolja. Že obstoječe procese, podatke, kontekst in orodja povežemo v AI sistem, ki natančno pozna vaše podjetje. Vaš sistem nadgradimo, ne prepišemo.",
   applicationName: "AI Sistemi",
+  other: {
+    // ChatGPT Business Hub ownership verification (OpenAI). Keep while the profile is managed.
+    "business-profile-verification": "IXMNLcaPRKXOTjwkN7Pv5NpEOq9GLIw6bfVoIV2wquI",
+  },
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
