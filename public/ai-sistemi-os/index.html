@@ -1137,7 +1137,7 @@ v.addEventListener("ended",()=>{v.muted=true;v.loop=true;b.setAttribute("aria-pr
 /* iPad v praznem prostoru: desno od naslova, nad lede, brez prekrivanja gumba za vklop */
 (() => {
   const ip=document.querySelector(".ipad"),st=document.getElementById("stage"),pb=document.getElementById("pbtn");
-  const h1=document.querySelector(".hero-copy h1"),lede=document.querySelector(".hero-copy .lede");
+  const h1=document.querySelector(".hero-copy h1,.hero-copy .hh"),lede=document.querySelector(".hero-copy .lede");
   if(!ip||!st)return;
   const rects=el=>{const r=document.createRange();r.selectNodeContents(el);return [...r.getClientRects()]};
   const prod=document.getElementById("prod");
