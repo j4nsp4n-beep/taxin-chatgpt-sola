@@ -6,6 +6,7 @@ import { useEffect, useState } from "react";
 const links = [
   { href: "/#kako-poteka", label: "Pristop" },
   { href: "/#za-koga", label: "Za koga" },
+  { href: "/ai-sistemi-os", label: "AI Sistemi OS" },
   { href: "/blog", label: "Blog" },
   { href: "/ocena-procesa", label: "Ocena procesa" },
   { href: "/o-nas", label: "O nas" },

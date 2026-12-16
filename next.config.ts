@@ -65,6 +65,10 @@ const nextConfig: NextConfig = {
         destination: "/en/index.html",
       },
       {
+        source: "/ai-sistemi-os",
+        destination: "/ai-sistemi-os/index.html",
+      },
+      {
         source: "/ai-kot-generator-prihrankov",
         destination: "/ai-kot-generator-prihrankov/index.html",
       },

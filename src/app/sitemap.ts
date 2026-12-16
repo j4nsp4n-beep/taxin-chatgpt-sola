@@ -17,6 +17,7 @@ const routes: {
   { path: "/pregled-procesa", priority: 0.9, changeFrequency: "monthly", lastModified: STATIC_LAST_MODIFIED },
   { path: "/ocena-procesa", priority: 0.9, changeFrequency: "monthly", lastModified: STATIC_LAST_MODIFIED },
   { path: "/blog", priority: 0.8, changeFrequency: "weekly", lastModified: STATIC_LAST_MODIFIED },
+  { path: "/ai-sistemi-os", priority: 0.8, changeFrequency: "monthly", lastModified: "2026-12-16" },
   { path: "/o-nas", priority: 0.7, changeFrequency: "monthly", lastModified: "2026-12-15" },
 ];
 

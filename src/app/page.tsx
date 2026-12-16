@@ -1023,6 +1023,9 @@ export default function PregledPripravljenosti() {
           <Link href="/ai-kot-generator-prihrankov" className="transition hover:text-white/70">
             Primer generatorja prihrankov
           </Link>
+          <Link href="/ai-sistemi-os" className="transition hover:text-white/70">
+            AI Sistemi OS
+          </Link>
           <Link href="/blog" className="transition hover:text-white/70">
             Blog
           </Link>
