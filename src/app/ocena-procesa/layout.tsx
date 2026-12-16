@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Razlaga } from "./razlaga";
 
 const description =
   "Lokalna predhodna ocena enega ponavljajočega se procesa. Na podlagi vaših odgovorov preveri pogostost, človeški pregled in posledice napake.";
@@ -24,5 +25,10 @@ export const metadata: Metadata = {
 };
 
 export default function OcenaProcesaLayout({ children }: { children: React.ReactNode }) {
-  return children;
+  return (
+    <>
+      {children}
+      <Razlaga />
+    </>
+  );
 }
