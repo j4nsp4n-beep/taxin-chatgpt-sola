@@ -15,19 +15,21 @@ tip: GEO
 author: Jan Špan
 publisher: AI Sistemi
 date: 2026-05-31
-date_modified: 2026-12-08
+date_modified: 2026-12-16
 status: published
 title_tag: "EU AI Act Slovenija: člen 4 in AI pismenost"
-meta_description: "EU AI Act Slovenija: kaj člen 4 zahteva od podjetij, kdaj velja AI pismenost in kako pripraviti usposabljanje zaposlenih."
+meta_description: "EU AI Act Slovenija: kaj člen 4 po digitalnem omnibusu zahteva od podjetij, kaj velja od 27. 7. 2026 in kako pripraviti usposabljanje zaposlenih."
 hero_image: hub/content/blog/heroes/eu-ai-act-clen-4-obveznost-usposabljanja/hero.png
 hero_base_image: hub/content/blog/heroes/eu-ai-act-clen-4-obveznost-usposabljanja/base.png
 ---
 
 # EU AI Act Slovenija: kaj člen 4 pomeni za usposabljanje zaposlenih
 
+> **Posodobljeno 16. 12. 2026.** 27. julija 2026 je začel veljati [digitalni omnibus o umetni inteligenci](https://www.gov.si/novice/2026-07-27-zacel-veljati-digitalni-omnibus-o-umetni-inteligenci/) (Uredba (EU) 2026/1744). Spremenil je besedilo 4. člena o AI pismenosti in prestavil roke za visokotvegane sisteme. Članek upošteva novo besedilo.
+
 Marca 2023 je [ChatGPT v slovenskem podjetju](https://aisistemi.si/blog/chatgpt-za-slovensko-podjetje) pomenil novo orodje.
 
-Maja 2026 pomeni tudi novo obveznost.
+Danes pomeni tudi obveznost.
 
 Direktor ga uporablja za pripravo osnutka e-pošte. HR vodja z njim popravi oglas za zaposlitev. Prodaja si pomaga pri ponudbi, compliance pa šele zdaj ugotavlja, da vprašanje ni več samo, ali AI deluje. Vprašanje je, ali ljudje razumejo, kaj z njim počnejo, kje so meje in kdo odgovarja, ko gre odgovor v delo.
 
@@ -39,11 +41,13 @@ Namesto univerzalnega tečaja o nevronskih mrežah potrebujete operativno higien
 
 ## Kaj člen 4 EU AI Act dejansko zahteva od podjetja?
 
-Člen 4 zahteva, da ponudniki in uporabniki AI sistemov poskrbijo za zadostno raven AI pismenosti pri ljudeh, ki v njihovem imenu delajo z AI.
+Po digitalnem omnibusu morajo ponudniki in uvajalci AI sistemov sprejeti ukrepe, ki podpirajo razvoj ustreznega znanja in razumevanja AI pri zaposlenih in drugih osebah, ki v njihovem imenu upravljajo ali uporabljajo te sisteme.
 
-Uradno besedilo [Regulation (EU) 2024/1689 na EUR-Lex](https://eur-lex.europa.eu/eli/reg/2024/1689/oj?locale=en) pravi, da morajo ponudniki in uporabniki sistemov umetne inteligence sprejeti ukrepe, s katerimi po najboljših močeh zagotovijo primerno raven znanja zaposlenih in drugih oseb, ki se v njihovem imenu ukvarjajo z delovanjem in uporabo AI sistemov.
+Pri tem morajo upoštevati tehnično znanje, izkušnje, izobrazbo in usposobljenost teh ljudi ter okoliščine uporabe posameznega sistema. Tako novo besedilo povzema [vlada ob začetku veljavnosti omnibusa](https://www.gov.si/novice/2026-07-27-zacel-veljati-digitalni-omnibus-o-umetni-inteligenci/).
 
-To je široko.
+Prvotno besedilo [Uredbe (EU) 2024/1689](https://eur-lex.europa.eu/eli/reg/2024/1689/oj?locale=en) je zahtevalo, da podjetje po najboljših močeh zagotovi »zadostno« raven pismenosti. Ta merila v novem besedilu ni več. Dolžnost sprejeti ukrepe pa je ostala.
+
+To je še vedno široko.
 
 Za podjetje, ki uporablja [ChatGPT, Copilot ali drug AI sistem](https://aisistemi.si/blog/chatgpt-claude-copilot-katerega-izbrati) pri delu, je najbolj pomembna beseda "uporabnik". V uredbi se uporablja izraz deployer: oseba ali organizacija, ki uporablja AI sistem pod svojo odgovornostjo v poklicnem kontekstu. Za večino slovenskih podjetij to pomeni: če zaposleni uporabljajo AI pri službenem delu, podjetje tega ne more obravnavati kot zasebnega eksperimenta.
 
@@ -51,13 +55,13 @@ Obveznost se prilagaja vlogi. Zaposleni v administraciji ne potrebuje istega zna
 
 Tu se pokaže prava teža člena 4.
 
-Zakon ne zahteva popolnosti. Zahteva razumne ukrepe glede na kontekst, znanje, izkušnje, namen uporabe in ljudi, na katere AI vpliva.
+Zakon ne zahteva popolnosti. Zahteva ukrepe, prilagojene znanju ljudi in okoliščinam, v katerih AI uporabljajo.
 
-> **Niste prepričani, ali vaša trenutna uporaba AI že odpira obveznost člena 4?** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-procesa) Pregledamo en konkreten proces, orodja in vloge, kjer AI že sodeluje pri delu.
+> **Niste prepričani, ali vaša trenutna uporaba AI že odpira obveznost člena 4?** [Rezervirajte brezplačen 30-minutni pregled procesa.](https://aisistemi.si/pregled-procesa) Pregledamo en konkreten proces, orodja in vloge, kjer AI že sodeluje pri delu.
 
 ## Kdaj se je obveznost začela uporabljati v Sloveniji?
 
-Za člen 4 je ključni datum 2. februar 2025.
+Za člen 4 sta ključna dva datuma: 2. februar 2025, ko se je obveznost začela uporabljati, in 27. julij 2026, ko je začelo veljati novo besedilo iz omnibusa.
 
 EU AI Act se kot uredba uporablja neposredno v državah članicah. To pomeni, da za slovensko podjetje ni treba čakati na poseben slovenski zakon, da bi osnovna obveznost AI pismenosti postala relevantna. Člen 113 določa, da se poglavji I in II uporabljata od 2. februarja 2025, člen 4 pa je v poglavju I.
 
@@ -67,7 +71,7 @@ Nadzor je druga plast.
 
 Komisija pojasnjuje, da nadzor in javno izvrševanje člena 4 nista pri AI Office, ampak pri nacionalnih organih za nadzor trga, ki začnejo nadzirati in izvrševati pravila od 2. avgusta 2026. To je pomembna razlika. Obveznost ni čez dve leti. Mehanizem nadzora pa se postavlja postopno.
 
-Maja 2026 je tu še zakonodajni premik. Evropska komisija je 7. maja 2026 objavila, da sta Svet EU in Evropski parlament dosegla [politični dogovor o poenostavitvah AI pravil](https://digital-strategy.ec.europa.eu/en/news/eu-agrees-simplify-ai-rules-boost-innovation-and-ban-nudification-apps-protect-citizens), ki med drugim urejajo dele izvajanja AI Act. Dokler spremembe niso formalno sprejete in objavljene, ostaja veljavno trenutno besedilo uredbe.
+Maja 2026 sta Svet EU in Evropski parlament dosegla [politični dogovor o poenostavitvah](https://digital-strategy.ec.europa.eu/en/news/eu-agrees-simplify-ai-rules-boost-innovation-and-ban-nudification-apps-protect-citizens). Ta je postal Uredba (EU) 2026/1744 in je [začela veljati 27. 7. 2026](https://www.gov.si/novice/2026-07-27-zacel-veljati-digitalni-omnibus-o-umetni-inteligenci/). Poleg 4. člena je spremenila roke za visokotvegane sisteme: pravila za sisteme iz Priloge III, kamor sodi tudi zaposlovanje, se začnejo uporabljati 2. decembra 2027, za sisteme iz Priloge I pa 2. avgusta 2028. Druge določbe brez posebnega roka se uporabljajo od 2. avgusta 2026, med njimi pravila o preglednosti iz 50. člena.
 
 Za podjetje je praktičen sklep precej enostaven: ne čakajte na prvi nadzor, da ugotovite, kdo v podjetju uporablja AI in po katerih pravilih.
 
@@ -89,7 +93,7 @@ Zaposleni mora vedeti:
 
 Seznam je zelo praktičen.
 
-Predstavljajte si prodajno ekipo, ki pripravlja ponudbe. Če zaposleni AI naloži zadnji mail stranke, ne doda pa cenika, pogodbenih omejitev in posebnega dogovora, lahko dobi lep odgovor z napačno ceno. Če HR uporabi AI za pregled prijav, mora razumeti tveganja pristranskosti in pravila pri zaposlovanju. Če direktor uporablja AI za povzetek finančnih podatkov, mora vedeti, kje so meje zaupnosti in kako preveriti številke.
+Predstavljajte si prodajno ekipo, ki pripravlja ponudbe. Če zaposleni AI naloži zadnji mail stranke, ne doda pa cenika, pogodbenih omejitev in posebnega dogovora, lahko dobi lep odgovor z napačno ceno. Če HR uporabi AI za pregled prijav, mora razumeti tveganja pristranskosti in pravila pri zaposlovanju. Sistemi za zaposlovanje sodijo v Prilogo III, za katero pravila o visokem tveganju veljajo od 2. decembra 2027. Če direktor uporablja AI za povzetek finančnih podatkov, mora vedeti, kje so meje zaupnosti in kako preveriti številke.
 
 Umetna inteligenca zakonodaja zato ne rešuje samo pravne odgovornosti. Prisili podjetje, da končno opiše, kako se AI uporablja pri delu.
 
@@ -117,7 +121,7 @@ Tu je poudarek drugje. Vodje morajo vedeti, kje AI spreminja proces in odgovorno
 
 Pri tem pomaga sistemski pristop. Če AI ostane raztresen po osebnih računih, ni jasno, kdo kaj uporablja. Če ga vpeljete skozi proces, se znanje lažje poveže z odgovornostjo. Zato ima [AI sistem za podjetje](https://aisistemi.si/pregled-procesa) največ smisla tam, kjer poveže orodja, podatke, pravila in človeški pregled.
 
-> **Imate AI v ekipah, vendar nimate pregleda nad vlogami in pravili?** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-procesa) V kratkem pregledu razdelimo uporabo AI po vlogah in določimo prvo raven usposabljanja.
+> **Imate AI v ekipah, vendar nimate pregleda nad vlogami in pravili?** [Rezervirajte brezplačen 30-minutni pregled procesa.](https://aisistemi.si/pregled-procesa) V kratkem pregledu razdelimo uporabo AI po vlogah in določimo prvo raven usposabljanja.
 
 ## Kaj je realen 30-dnevni načrt za člen 4?
 
@@ -188,7 +192,7 @@ Dobro usposabljanje zaposlenih za AI pismenost se začne pri dejanskem delu ljud
 <details>
 <summary>Kakšna dokazila naj podjetje hrani za compliance pri členu 4?</summary>
 
-Dokazila naj pokažejo, da podjetje ni samo govorilo o AI pismenosti, ampak je ukrepalo. Za compliance so uporabni predvsem preprosti zapisi: datum usposabljanja, vsebina, udeleženci, njihove vloge, odgovorna oseba in verzija internih pravil. Ob tem pomaga kratek register AI orodij, kjer so zapisani namen uporabe, lastnik, tip podatkov, uporabniki in glavna tveganja. Če imate ločene ravni usposabljanja, shranite tudi razlago, zakaj so osnovni uporabniki, napredni uporabniki, HR, IT, compliance in direktor dobili različne vsebine. Tak zapis ne pomeni pravne popolnosti, daje pa razumno sled. Člen 4 govori o primerni ravni znanja glede na kontekst, izkušnje, namen uporabe in ljudi, na katere AI vpliva. Dokazila naj zato sledijo isti logiki. Naj bodo kratka, berljiva in povezana z dejanskim procesom. Nadzor bo lažje razumel mapo s konkretnimi ukrepi kot splošno predstavitev o umetni inteligenci.
+Dokazila naj pokažejo, da podjetje ni samo govorilo o AI pismenosti, ampak je ukrepalo. Za compliance so uporabni predvsem preprosti zapisi: datum usposabljanja, vsebina, udeleženci, njihove vloge, odgovorna oseba in verzija internih pravil. Ob tem pomaga kratek register AI orodij, kjer so zapisani namen uporabe, lastnik, tip podatkov, uporabniki in glavna tveganja. Če imate ločene ravni usposabljanja, shranite tudi razlago, zakaj so osnovni uporabniki, napredni uporabniki, HR, IT, compliance in direktor dobili različne vsebine. Tak zapis ne pomeni pravne popolnosti, daje pa razumno sled. Člen 4 po omnibusu zahteva ukrepe, ki upoštevajo znanje, izkušnje in izobrazbo ljudi ter okoliščine uporabe. Dokazila naj zato sledijo isti logiki. Naj bodo kratka, berljiva in povezana z dejanskim procesom. Nadzor bo lažje razumel mapo s konkretnimi ukrepi kot splošno predstavitev o umetni inteligenci.
 
 </details>
 
@@ -209,7 +213,7 @@ Razlika je v namenu. Običajen tečaj o umetni inteligenci pogosto razlaga model
 <details>
 <summary>Kaj pomeni nadzor po 2. avgustu 2026 za slovenska podjetja?</summary>
 
-Evropska komisija pojasnjuje, da javno izvrševanje člena 4 ni pri AI Office, ampak pri nacionalnih organih za nadzor trga, ki začnejo nadzirati in izvrševati pravila od 2. avgusta 2026. Obveznost AI pismenosti pa se je po členu 113 začela uporabljati prej, ker poglavji I in II veljata od 2. februarja 2025. Za podjetje je razlika pomembna. Ne gre samo za vprašanje, kdaj pride nadzor, ampak ali lahko že danes pokažete razumne ukrepe. Če imate popis orodij, razdeljene vloge, kratka pravila, izvedeno usposabljanje zaposlenih in dokazila, imate boljšo osnovo za pogovor o compliance. Če tega ni, bo težje razložiti, kako ste poskrbeli za primerno raven znanja. Pri EU AI Act Slovenija zato ni najbolj smiselno čakati na prvi uradni pregled. Bolj varno je začeti pri enem procesu, kjer AI že vpliva na dokument, odločitev ali komunikacijo s stranko.
+Evropska komisija pojasnjuje, da javno izvrševanje člena 4 ni pri AI Office, ampak pri nacionalnih organih za nadzor trga, ki začnejo nadzirati in izvrševati pravila od 2. avgusta 2026. Obveznost AI pismenosti pa se je po členu 113 začela uporabljati prej, ker poglavji I in II veljata od 2. februarja 2025. Za podjetje je razlika pomembna. Ne gre samo za vprašanje, kdaj pride nadzor, ampak ali lahko že danes pokažete razumne ukrepe. Če imate popis orodij, razdeljene vloge, kratka pravila, izvedeno usposabljanje zaposlenih in dokazila, imate boljšo osnovo za pogovor o compliance. Če tega ni, bo težje razložiti, katere ukrepe ste sprejeli. Pri EU AI Act Slovenija zato ni najbolj smiselno čakati na prvi uradni pregled. Bolj varno je začeti pri enem procesu, kjer AI že vpliva na dokument, odločitev ali komunikacijo s stranko.
 
 </details>
 
@@ -235,4 +239,4 @@ En lastnik. Ena pravila. En dokaz usposabljanja.
 
 Potem širite.
 
-> **Če želite člen 4 urediti brez panike, začnite pri dejanski uporabi AI.** [Rezervirajte 30-minutni pregled pripravljenosti.](https://aisistemi.si/pregled-procesa) Skupaj naredimo prvi zemljevid orodij, vlog in dokazov, ki jih podjetje potrebuje za odgovorno uporabo AI.
+> **Če želite člen 4 urediti brez panike, začnite pri dejanski uporabi AI.** [Rezervirajte brezplačen 30-minutni pregled procesa.](https://aisistemi.si/pregled-procesa) Skupaj naredimo prvi zemljevid orodij, vlog in dokazov, ki jih podjetje potrebuje za odgovorno uporabo AI.
