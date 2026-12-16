@@ -205,30 +205,32 @@ export default async function BlogPostPage({
           </div>
         </article>
 
-        <section className="border-t border-slate-100 bg-slate-50 py-16 md:py-20">
-          <div className="mx-auto max-w-3xl px-6 text-center">
-            <h2 className="text-2xl font-extrabold text-slate-900 md:text-3xl">
-              Hočete to videti pri svojem podjetju?
-            </h2>
-            <p className="mx-auto mt-4 max-w-xl text-base leading-relaxed text-slate-600">
-              30 minut, brez obveznosti. Prinesite en proces, dobite jasno oceno, ali ima AI danes smisel.
-            </p>
-            <div className="mt-8 flex flex-wrap justify-center gap-3">
-              <Link
-                href={ctaHref}
-                className="rounded-full bg-[#ff5722] px-6 py-3 text-sm font-semibold text-white transition hover:bg-[#ff4500]"
-              >
-                Nadaljujte z naslednjim korakom
-              </Link>
-              <Link
-                href={ctaHref === "/pregled-procesa" ? "/ocena-procesa" : "/pregled-procesa"}
-                className="rounded-full border border-slate-300 px-6 py-3 text-sm font-semibold text-slate-700 transition hover:border-slate-900 hover:text-slate-900"
-              >
-                {ctaHref === "/pregled-procesa" ? "Predhodna ocena procesa" : "Človeški pregled procesa"}
-              </Link>
+        {!post.inlineCtaOnly && (
+          <section className="border-t border-slate-100 bg-slate-50 py-16 md:py-20">
+            <div className="mx-auto max-w-3xl px-6 text-center">
+              <h2 className="text-2xl font-extrabold text-slate-900 md:text-3xl">
+                Hočete to videti pri svojem podjetju?
+              </h2>
+              <p className="mx-auto mt-4 max-w-xl text-base leading-relaxed text-slate-600">
+                30 minut, brez obveznosti. Prinesite en proces, dobite jasno oceno, ali ima AI danes smisel.
+              </p>
+              <div className="mt-8 flex flex-wrap justify-center gap-3">
+                <Link
+                  href={ctaHref}
+                  className="rounded-full bg-[#ff5722] px-6 py-3 text-sm font-semibold text-white transition hover:bg-[#ff4500]"
+                >
+                  Nadaljujte z naslednjim korakom
+                </Link>
+                <Link
+                  href={ctaHref === "/pregled-procesa" ? "/ocena-procesa" : "/pregled-procesa"}
+                  className="rounded-full border border-slate-300 px-6 py-3 text-sm font-semibold text-slate-700 transition hover:border-slate-900 hover:text-slate-900"
+                >
+                  {ctaHref === "/pregled-procesa" ? "Predhodna ocena procesa" : "Človeški pregled procesa"}
+                </Link>
+              </div>
             </div>
-          </div>
-        </section>
+          </section>
+        )}
       </main>
 
       <script

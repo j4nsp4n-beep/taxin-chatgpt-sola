@@ -21,6 +21,7 @@ export type BlogPostMeta = {
   primaryKeyword?: string;
   secondaryKeywords: string[];
   ctaTarget?: string;
+  inlineCtaOnly?: boolean;
   topic?: string | string[];
   type?: string;
   heroImage?: string;
@@ -117,6 +118,7 @@ function normalizeMeta(slug: string, data: Record<string, unknown>): BlogPostMet
     publisher: (data.publisher as string) || "AI Sistemi",
     primaryKeyword: (data.primary_kwd as string) || undefined,
     secondaryKeywords,
+    inlineCtaOnly: data.inline_cta_only === true,
     ctaTarget: (data.cta_target as string) || undefined,
     topic: (data.topic as string | string[]) || undefined,
     type: (data.tip as string) || undefined,
