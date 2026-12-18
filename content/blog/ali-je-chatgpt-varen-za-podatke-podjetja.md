@@ -19,7 +19,7 @@ author: Jan Špan
 author_url: https://aisistemi.si/o-nas
 publisher: AI Sistemi
 date: 2026-12-18
-status: draft
+status: published
 inline_cta_only: true
 hero_image: hub/content/blog/heroes/2026-12-paket/out/ali-je-chatgpt-varen-za-podatke-podjetja-hero.jpg
 hero_base_image: hub/content/blog/heroes/2026-12-paket/out/ali-je-chatgpt-varen-za-podatke-podjetja-base.png
