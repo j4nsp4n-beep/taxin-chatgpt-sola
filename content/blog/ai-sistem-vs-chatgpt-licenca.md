@@ -17,7 +17,7 @@ tip: SEO+GEO
 author: Jan Špan
 publisher: AI Sistemi
 date: 2026-12-26
-status: draft
+status: published
 inline_cta_only: true
 hero_image: hub/content/blog/heroes/2026-12-paket/out/ai-sistem-vs-chatgpt-licenca-hero.jpg
 hero_base_image: hub/content/blog/heroes/2026-12-paket/out/ai-sistem-vs-chatgpt-licenca-base.png
